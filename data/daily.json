@@ -1,11 +1,15 @@
 {
-  "generatedAt": "2026-12-07T20:26:08.319Z",
-  "asOf": "2026-12-07",
+  "generatedAt": "2026-12-08T00:23:27.946Z",
+  "asOf": "2026-12-08",
   "version": "1",
   "brief": {
     "markdown": "TOP LINE\nStanding template. Add ANTHROPIC_API_KEY to generate a live brief from today's data.\n\nNOMINATIONS\nSee the nominations module for pipeline status and committee-versus-floor splits.\n\nLEGISLATION & RULES\nSee bills for Treasury-nexus items and the CRA tab for new rules and review windows.\n\nHEARINGS\nBuild the member dossier and predicted questions before any scheduled Treasury appearance."
   },
   "briefArchive": [
+    {
+      "date": "2026-12-08",
+      "markdown": "TOP LINE\nStanding template. Add ANTHROPIC_API_KEY to generate a live brief from today's data.\n\nNOMINATIONS\nSee the nominations module for pipeline status and committee-versus-floor splits.\n\nLEGISLATION & RULES\nSee bills for Treasury-nexus items and the CRA tab for new rules and review windows.\n\nHEARINGS\nBuild the member dossier and predicted questions before any scheduled Treasury appearance."
+    },
     {
       "date": "2026-12-07",
       "markdown": "TOP LINE\nStanding template. Add ANTHROPIC_API_KEY to generate a live brief from today's data.\n\nNOMINATIONS\nSee the nominations module for pipeline status and committee-versus-floor splits.\n\nLEGISLATION & RULES\nSee bills for Treasury-nexus items and the CRA tab for new rules and review windows.\n\nHEARINGS\nBuild the member dossier and predicted questions before any scheduled Treasury appearance."
@@ -121,20 +125,9 @@
     {
       "date": "2026-11-09",
       "markdown": "TOP LINE\nStanding template. Add ANTHROPIC_API_KEY to generate a live brief from today's data.\n\nNOMINATIONS\nSee the nominations module for pipeline status and committee-versus-floor splits.\n\nLEGISLATION & RULES\nSee bills for Treasury-nexus items and the CRA tab for new rules and review windows.\n\nHEARINGS\nBuild the member dossier and predicted questions before any scheduled Treasury appearance."
-    },
-    {
-      "date": "2026-11-08",
-      "markdown": "TOP LINE\nStanding template. Add ANTHROPIC_API_KEY to generate a live brief from today's data.\n\nNOMINATIONS\nSee the nominations module for pipeline status and committee-versus-floor splits.\n\nLEGISLATION & RULES\nSee bills for Treasury-nexus items and the CRA tab for new rules and review windows.\n\nHEARINGS\nBuild the member dossier and predicted questions before any scheduled Treasury appearance."
     }
   ],
   "thisWeek": [
-    {
-      "date": "2026-12-07",
-      "kind": "Rule takes effect",
-      "title": "Transparency in Coverage",
-      "detail": "Treasury Department",
-      "url": "https://www.federalregister.gov/documents/2026/10/06/2026-20447/transparency-in-coverage"
-    },
     {
       "date": "2026-12-10",
       "kind": "Hearing",
@@ -169,6 +162,13 @@
       "title": "Sale and Issue of Marketable Book-Entry Treasury Bills, Notes, and Bonds",
       "detail": "Treasury Department",
       "url": "https://www.federalregister.gov/documents/2026/10/15/2026-21069/sale-and-issue-of-marketable-book-entry-treasury-bills-notes-and-bonds"
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "CRA review window closes",
+      "title": "Non-Applicability of Section 357(c) to Consolidated Groups",
+      "detail": "Treasury Department",
+      "url": "https://www.federalregister.gov/documents/2026/10/16/2026-21253/non-applicability-of-section-357c-to-consolidated-groups"
     }
   ],
   "nominations": [
@@ -178,7 +178,7 @@
       "committee": "Banking",
       "stage": "Floor scheduled",
       "date": "2026-12-01",
-      "daysInStage": 6,
+      "daysInStage": 7,
       "floor": "",
       "committeeVote": "",
       "committeeKind": "pending",
@@ -264,6 +264,18 @@
       },
       "news": [
         {
+          "title": "Senate Banking Sends Trump’s SEC Picks to the Floor as Lame-Duck Clock Ticks - unchainedcrypto.com",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaEVMMktLWWNCc0R2bFI5T185ZFEwMEpJaURIUEl3VnZ3bE1OeHpUczhyYkRRaWRZMXJNREN6Q2VyRWgzQTNRb204UEtycV9RWHhjZlZ6ZG1Kdmt1RE04QWViTHRONWQ2ZmRBRG9MZ0h1NHllQTdSQzh1emJiSkRKcm00Qmx3ZzgwdElnWlVOd1hxaW9tYVhFc1NMdmxCTXpxc1RZTGVjcw?oc=5",
+          "source": "unchainedcrypto.com",
+          "date": "Wed, 02 Dec 2026"
+        },
+        {
+          "title": "SEC Nominees Johnson and Levine Advance to Senate Floor - Altcoin Buzz",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQLU5lVGQ2OGFWRGZ2NzZaVEo5YzBrVzhHY0s4V2UtcDVmTmlBZW5wLXNKLXROcWdKaWRfc1ZVbGdiUm9SeEgxR0dHaDJqVUZBVG9CRkY4MkNMb3ItNlJka0YxbVZKWFpEOVRFRVVmc1R4MmRReHpXZFZWWG9Ea2ttYjBpN1NRcWFySVE?oc=5",
+          "source": "Altcoin Buzz",
+          "date": "Wed, 02 Dec 2026"
+        },
+        {
           "title": "Senate Banking unanimously advances SEC nominees - Roll Call",
           "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdHkwNmJUUDA5WXRfbHd3ZDBUWHA2N1dKeWVHVjB6SmFuU2J1WU5OUHRxdjdZSkZKTE5PRERHYW5wMWFuYVl6WThhZEZOZ2lsOW9Lb3R2V2FsOEFvdktuUTFUSTNuUjdJaWxaYVdPWkZfcWRJQVV6MXJFR3ZnQjg4MzVYZXM5R28?oc=5",
           "source": "Roll Call",
@@ -280,18 +292,6 @@
           "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5TbXdYb0dXTTkxRTdQakplSUtHaXNWSGZmaElpaVVrbndSTmxhQk1Pb2Rpb2g2eXdsRkJlM0NpeWdMbURRTDJIQWlZaHRfM1FQSE5ZeWgtSm95Y0JGRDJZMGxuX1hRdlpNekVpZ0RLVWpRQQ?oc=5",
           "source": "Legis1",
           "date": "Mon, 30 Nov 2026"
-        },
-        {
-          "title": "Treasury nominee noncommittal on responsibility for rogue AI agents in accounts - FedScoop",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9Oc2hTUDZwSV9OZUM5aHplbHRhZ1B6YTBoenhDSDhGVWhNd0t0TEFKSU1nVnpMZmN1ekdkZTJCUVF6SWdTUkxZcXlROHdnSHpuRHlLOXpUTFBNTkxPSHVqeG1SMzR3UFdQRlpDTEdUYw?oc=5",
-          "source": "FedScoop",
-          "date": "Fri, 20 Nov 2026"
-        },
-        {
-          "title": "WATCH: At Hearing, Gallego Questions Nominees on How They Plan to Protect Investors Against AI - U.S. Senate (.gov)",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQbXZGZk9PSHlHZU1KX1U2YVdkRGg5aE0xcmxGV1doWW81TmVabDV2em5Sa2dsMERzWk9GN1FUaGdtRmJDQ3hDekcxQzRWcDlOSTJZUmV3c0NYNkVMTmxKN0JZOEFSZFczd3JTSHU0VG9KQnBYSktEa3lJQVZneXo5QWZQaEgzekhETzFnU1Vua3dzUU5uT3NaUklKUmV3ZFN5OVBVdjE4MVBVV09QNzlSX3EyWTcwLUh0eDlfbTc2MlFFZHpUb29PSF8xRURqcDhOUldxdW55cjRVUzA3?oc=5",
-          "source": "U.S. Senate (.gov)",
-          "date": "Fri, 20 Nov 2026"
         }
       ],
       "newsSummary": "",
@@ -303,7 +303,7 @@
       "committee": "Banking",
       "stage": "Floor scheduled",
       "date": "2026-12-01",
-      "daysInStage": 6,
+      "daysInStage": 7,
       "floor": "",
       "committeeVote": "",
       "committeeKind": "pending",
@@ -401,6 +401,12 @@
           "date": "Wed, 02 Dec 2026"
         },
         {
+          "title": "Senate Banking Sends Trump’s SEC Picks to the Floor as Lame-Duck Clock Ticks - unchainedcrypto.com",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaEVMMktLWWNCc0R2bFI5T185ZFEwMEpJaURIUEl3VnZ3bE1OeHpUczhyYkRRaWRZMXJNREN6Q2VyRWgzQTNRb204UEtycV9RWHhjZlZ6ZG1Kdmt1RE04QWViTHRONWQ2ZmRBRG9MZ0h1NHllQTdSQzh1emJiSkRKcm00Qmx3ZzgwdElnWlVOd1hxaW9tYVhFc1NMdmxCTXpxc1RZTGVjcw?oc=5",
+          "source": "unchainedcrypto.com",
+          "date": "Wed, 02 Dec 2026"
+        },
+        {
           "title": "AHEAD OF COMMITTEE VOTE, WARREN RELEASES ALARMING RESPONSES FROM TRUMP'S REPUBLICAN SEC, TREASURY, DOT NOMINEES - InsuranceNewsNet",
           "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOdEEzbmtFZEVXT3N3MzNrbnFwY1FGeDBjRkdfOEZYbkllcnVYS3BUejA3SmY1TjlSVzVUNkVuN1BTdW5iODNmRHR1MDYwUjVYVFBMZXVDbFJ4T201bm9HbFpFNVV2aEZ6bWFuek5YajhTdHF6SzJzc2ZucmFZLWhfQVM3WW5nSG15eGRFSUg4UElQcjJRTkN0S0pzQkxGdTY1ajdQQkdXRTdnd2ticTRQQTZOZTI0X0FOMk9oQ2pGSXlXcG1RbXRrX0tIMmM5cTBNbDJnUm5oTDYybDBiaGc?oc=5",
           "source": "InsuranceNewsNet",
@@ -411,12 +417,6 @@
           "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdHkwNmJUUDA5WXRfbHd3ZDBUWHA2N1dKeWVHVjB6SmFuU2J1WU5OUHRxdjdZSkZKTE5PRERHYW5wMWFuYVl6WThhZEZOZ2lsOW9Lb3R2V2FsOEFvdktuUTFUSTNuUjdJaWxaYVdPWkZfcWRJQVV6MXJFR3ZnQjg4MzVYZXM5R28?oc=5",
           "source": "Roll Call",
           "date": "Wed, 02 Dec 2026"
-        },
-        {
-          "title": "Senate Banking Committee Advances Trump’s SEC Picks, Warren Criticizes Republican Nominees - Forth.News",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5qX1ZnbWFPVFdKMGxaTk1mMm85UHFENllhY0x0b1lPT0FsWW5EMnp0Zjk3R0QxQWt1TEJFb2N4bGtCSkJDaXJfWU9YbW04SDNrMWJnVUxRbDczYmhNT25rVnRn?oc=5",
-          "source": "Forth.News",
-          "date": "Tue, 01 Dec 2026"
         }
       ],
       "newsSummary": "",
@@ -428,7 +428,7 @@
       "committee": "Banking",
       "stage": "Floor scheduled",
       "date": "2026-11-19",
-      "daysInStage": 18,
+      "daysInStage": 19,
       "floor": "",
       "committeeVote": "",
       "committeeKind": "pending",
@@ -553,7 +553,7 @@
       "committee": "Banking",
       "stage": "Floor scheduled",
       "date": "2026-11-18",
-      "daysInStage": 19,
+      "daysInStage": 20,
       "floor": "",
       "committeeVote": "",
       "committeeKind": "pending",
@@ -678,7 +678,7 @@
       "committee": "Banking",
       "stage": "Floor scheduled",
       "date": "2026-11-18",
-      "daysInStage": 19,
+      "daysInStage": 20,
       "floor": "",
       "committeeVote": "",
       "committeeKind": "pending",
@@ -770,9 +770,9 @@
           "date": "Wed, 02 Dec 2026"
         },
         {
-          "title": "Senate Tees Vote on Tax Court Judge, IRS Chief Counsel Nominees - news.bloombergtax.com",
+          "title": "Senate Tees Vote on Tax Court Judge, IRS Chief Counsel Nominees - Bloomberg Tax",
           "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSGtrMGtqVFZRX1dxUEd4bUVqM21xTnk3RGNjRXZuMmFucXdZQXFEOE5nbDZVOUg5MnBncjc3ZWtEeWszOXBGNS1VajN2VlZrUWIyVDFTTXdLeWVrYzJiemt2T0lLd2NjVEdyd1V1NVhsb1dUdXNzbUtrX2RuSXVzR1I2blQ1QVJGUWJpQnpTdUZTN2h0eC1JTUMtVDNvaG5hMHB5YmxKMEx1NTN1R2c?oc=5",
-          "source": "news.bloombergtax.com",
+          "source": "Bloomberg Tax",
           "date": "Wed, 02 Dec 2026"
         },
         {
@@ -803,7 +803,7 @@
       "committee": "Banking",
       "stage": "Floor scheduled",
       "date": "2026-09-24",
-      "daysInStage": 74,
+      "daysInStage": 75,
       "floor": "",
       "committeeVote": "",
       "committeeKind": "pending",
@@ -928,7 +928,7 @@
       "committee": "Banking",
       "stage": "Confirmed",
       "date": "2026-08-07",
-      "daysInStage": 122,
+      "daysInStage": 123,
       "floor": "51-47",
       "committeeVote": "",
       "committeeKind": "pending",
@@ -1416,7 +1416,7 @@
       "committee": "Banking",
       "stage": "Confirmed",
       "date": "2026-08-07",
-      "daysInStage": 122,
+      "daysInStage": 123,
       "floor": "51-47",
       "committeeVote": "",
       "committeeKind": "pending",
@@ -1832,7 +1832,7 @@
       "committee": "Banking",
       "stage": "Confirmed",
       "date": "2026-08-07",
-      "daysInStage": 122,
+      "daysInStage": 123,
       "floor": "51-47",
       "committeeVote": "",
       "committeeKind": "pending",
@@ -2512,7 +2512,7 @@
       "committee": "Banking",
       "stage": "Confirmed",
       "date": "2026-08-07",
-      "daysInStage": 122,
+      "daysInStage": 123,
       "floor": "51-47",
       "committeeVote": "",
       "committeeKind": "pending",
@@ -2526,9 +2526,9 @@
           "date": "Fri, 07 Aug 2026"
         },
         {
-          "title": "Trump Treasury Picks Confirmed Despite Pushback From Democrats - Bloomberg Tax",
+          "title": "Trump Treasury Picks Confirmed Despite Pushback From Democrats - news.bloombergtax.com",
           "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcHpzOWxlRWJJSlRQekc5Q2p4RzRzb18wNjk5SDcwUlQ1RXZtcFk3R0ZCZzhuQkxxeHNxeFlYWWZUaDZ0M243SGItNVMybWZiMUN5YVdjQlhleC1FMnVaeVRDMnJJVHJUa0hZXzZIUnl0VEx1cENRdTBKVFVPSEhSZVAyR2NJWHFjdWxPRTRMTlNobF93MWdqUGRMYldTZWVoNVFGenVPcmRaT3JxRDFUQg?oc=5",
-          "source": "Bloomberg Tax",
+          "source": "news.bloombergtax.com",
           "date": "Fri, 07 Aug 2026"
         },
         {
@@ -2888,7 +2888,7 @@
       "committee": "Banking",
       "stage": "Confirmed",
       "date": "2025-12-18",
-      "daysInStage": 354,
+      "daysInStage": 355,
       "floor": "53-43",
       "committeeVote": "",
       "committeeKind": "pending",
@@ -2923,7 +2923,7 @@
       "committee": "Banking",
       "stage": "Confirmed",
       "date": "2025-12-18",
-      "daysInStage": 354,
+      "daysInStage": 355,
       "floor": "53-43",
       "committeeVote": "",
       "committeeKind": "pending",
@@ -2955,9 +2955,9 @@
           "date": "Tue, 07 Oct 2025"
         },
         {
-          "title": "Bessent Taps Theurer for Deputy Secretary Duties at Treasury - Bloomberg",
+          "title": "Bessent Taps Theurer for Deputy Secretary Duties at Treasury - Bloomberg.com",
           "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZ1I2RVl6MkFfVU9sSHdhRHZqN2syVGtXSnRWSVNidGFWc1JDaGZVVkxlaGNsZVZtcEdZdHEyUzFlbnlCOHVONUpWU1ZtZzZENG5ScmthZVV5OGpIeXRwc2VySzB5cWtpN09PVFVxamcyb2VLTlljeDdHaXFDVm45VFV5c29uT3RLUmljVnYzWDZIWm9aWmZYSk1JOWVhWi1RSWZoLWp4aFI1OXpUWURuYw?oc=5",
-          "source": "Bloomberg",
+          "source": "Bloomberg.com",
           "date": "Tue, 07 Oct 2025"
         }
       ],
@@ -2970,7 +2970,7 @@
       "committee": "Banking",
       "stage": "Confirmed",
       "date": "2025-12-18",
-      "daysInStage": 354,
+      "daysInStage": 355,
       "floor": "53-43",
       "committeeVote": "",
       "committeeKind": "pending",
@@ -3017,7 +3017,7 @@
       "committee": "Banking",
       "stage": "Confirmed",
       "date": "2025-12-18",
-      "daysInStage": 354,
+      "daysInStage": 355,
       "floor": "53-43",
       "committeeVote": "",
       "committeeKind": "pending",
@@ -3064,7 +3064,7 @@
       "committee": "Banking",
       "stage": "Confirmed",
       "date": "2025-12-18",
-      "daysInStage": 354,
+      "daysInStage": 355,
       "floor": "53-43",
       "committeeVote": "",
       "committeeKind": "pending",
@@ -3111,7 +3111,7 @@
       "committee": "Banking",
       "stage": "Confirmed",
       "date": "2025-12-18",
-      "daysInStage": 354,
+      "daysInStage": 355,
       "floor": "53-43",
       "committeeVote": "",
       "committeeKind": "pending",
@@ -3131,6 +3131,12 @@
           "date": "Fri, 05 Jun 2026"
         },
         {
+          "title": "Democrats urge halt to production of Trump 24-karat gold coins - The Detroit News",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPbXQ4MFVxZ21CTy1VQUtZaFNsZUNaTHc0bmRLRGIwRUFtTTl2RjZZeE9YaUNTYm43UGxmblZ2VDBLMFdiTUhOdUF3WUd5RXhRQ2NtdHlvSl9TblRvZmNkX1JjWkhtaklDWGdfcW0wR1VtUElibTh6V1U4eWhMRy03clgzcTZqbHQzbEZfd1ZKOWFWTDdvOEtzcFUxVG1mN0JMUUlYMktjMFJZSm5Ca3BXZnFQV2dBeEZBSnhnWUpjSG9ib0h6OEc4?oc=5",
+          "source": "The Detroit News",
+          "date": "Fri, 05 Jun 2026"
+        },
+        {
           "title": "Leadership of Paul Hollis at the U.S. Mint Brings Optimism - Greysheet",
           "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWHpNM2NwN2ZzMWRIaHZJYkVEcENDQUs4YkNzckFKa2o4eGxHbWJZblRNeTZVNlVad3Q4ZEt1UmZEaUFYVG5aTkpuS05RNF9RSTF3UjJlZ0t2T1RCaFJ4cXN5czc0djhiaGk0aEZYRmhPQjExakV4YzZQcjhDMFlaeVNKSHZFVEtuWF9zNWVTR3lncXFQeG5DNQ?oc=5",
           "source": "Greysheet",
@@ -3141,12 +3147,6 @@
           "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPNGN2ZTRBeFA4aFNFdXVLem5rNVduMGhHek9UWWg2azNOUU9VRVpKTTdlTXR4bFZkWmxGalB1NENGTENRSDl6VXEwdm5BVlVhb3NvS3pUbUhoZGRWc1RfVFdqSGhsOE1SSUpDdjd2QmdsUUxBMFA3akpIaXQyZm1oazlEX3Fld282clRodWVZRVp6Yk9LcHk0emloODhrdjVUcWhrbk9VYzhUUW5tVldFQ2FGOWl4bkpPMVJTYXRPdTVpODBGT05xaTVMNEFfVWJGcTBzcDFlbHJlTWMwdGtvM0E3T1ZsSUgwckZ30gHwAUFVX3lxTFBlc0EwdF9nNkoydnUxLW1VTzRxMHZoeHU1SXVoR3FuNDdCQ01ab2NwTWRzUzhXUnZRQ0xoRU9QLXVJaWdaSVhaSlh5VG12UjRjbGQ2el9JdnBMWTBTVS1va3BhNl9oLUVTTmJObVdlVlY4dU5UWlVUME1zSnNFYzJjWHc2ZlFBQXE4bWRUaDNFc0xWUkRKR21uUHlZSFdidzRWNU5QOTlUQkk5M0FucGtQUm04NVFYUFZFVk1kbmJ0U3VYd0Rod1hBUlA2SDZtSkhKSElGeEdULWt0eVhKcXA4N29jV3N3djB4S01SSXFJbw?oc=5",
           "source": "NOLA.com",
           "date": "Sat, 31 Jan 2026"
-        },
-        {
-          "title": "Lifelong numismatist Paul Hollis confirmed as new U.S. Mint director - Canadian Coin News",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMk5UX25ZSWdQT0ZqZWRPc3RscEE1N2p2RXZNOG9VdGVBMVJwOXRycUhZdTBNblQzaTN6a2lJZ0tDSDEwY3lMZzl0cG5Ka1ZidHp6Yzlab1JiZTFtY05SZl9qOGFtbnpwQ2RMRVNoYkRVTjNiV0RUTF9hN29tNUZLRS1ucjNaYnJUSm5Fd1BFR1EyNlJydHUtaDVTN2tOdw?oc=5",
-          "source": "Canadian Coin News",
-          "date": "Thu, 08 Jan 2026"
         }
       ],
       "newsSummary": "",
@@ -3158,7 +3158,7 @@
       "committee": "Banking",
       "stage": "Confirmed",
       "date": "2025-10-07",
-      "daysInStage": 426,
+      "daysInStage": 427,
       "floor": "51-47",
       "committeeVote": "",
       "committeeKind": "pending",
@@ -3199,7 +3199,7 @@
       "committee": "Banking",
       "stage": "Confirmed",
       "date": "2025-10-07",
-      "daysInStage": 426,
+      "daysInStage": 427,
       "floor": "51-47",
       "committeeVote": "",
       "committeeKind": "pending",
@@ -3246,7 +3246,7 @@
       "committee": "Banking",
       "stage": "Confirmed",
       "date": "2025-10-07",
-      "daysInStage": 426,
+      "daysInStage": 427,
       "floor": "51-47",
       "committeeVote": "",
       "committeeKind": "pending",
@@ -3293,7 +3293,7 @@
       "committee": "Banking",
       "stage": "Confirmed",
       "date": "2025-07-23",
-      "daysInStage": 502,
+      "daysInStage": 503,
       "floor": "51-47",
       "committeeVote": "",
       "committeeKind": "pending",
@@ -3340,7 +3340,7 @@
       "committee": "Banking",
       "stage": "Confirmed",
       "date": "2025-07-15",
-      "daysInStage": 510,
+      "daysInStage": 511,
       "floor": "69-30",
       "committeeVote": "",
       "committeeKind": "pending",
@@ -3387,13 +3387,19 @@
       "committee": "Banking",
       "stage": "Confirmed",
       "date": "2025-07-10",
-      "daysInStage": 515,
+      "daysInStage": 516,
       "floor": "50-45",
       "committeeVote": "",
       "committeeKind": "pending",
       "note": "Confirmed by the Senate by Yea-Nay Vote. 50 - 45. Record Vote Number: 383.",
       "pn": "PN25-15",
       "news": [
+        {
+          "title": "Warren wants OCC, FDIC, Fed to answer for Indiana bank failure - Banking Dive",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYTFqV0ZRYmM5RDEzTV9GNWVtUi1SVW11d1AyVE92U280N0NVdHZIOVNvWVB5aHNZeGtqSnp5RE1IQnhiNXVUeFBDcTVKTEZWVnlsT1hjQTVfb2NDVVRvcDhQdWVzeDUwMWNXZUR2R0ZDR01nZmtBTExQZktmeWZXcXRwTzNnREt0RDByYTloS3I0OXhSOTY4RjVDMHRaRTAwNnFidmZXUTd6QWZxRFZFZXRB?oc=5",
+          "source": "Banking Dive",
+          "date": "Thu, 03 Dec 2026"
+        },
         {
           "title": "GOP senator hits Treasury over UBS, citing Nazi history - American Banker",
           "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWWRoUWJzcDc0b1g1eFJRc1dEMnhZMVh4N21tYUVkYWs4UXJBSThYN2FWTWV5TXhBcXdlWGtqWktVQlp4bmxkN2ptM2RJWkJVNGdwcmdsNFVhY3BIYkpuS2ZSaEgyT0hFYTRMWl9vdHFQTHVwS20yazR2QzhyQWoxTEZvZE9CcFl3alp0YjBPd2xoN2tD?oc=5",
@@ -3417,12 +3423,6 @@
           "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQlJBSERHdGFsZXlfb2E2VGJZbmpET040YUxQOS1VSVY3STlTTFpZcGlpajh2WW95aGVSUGpRck5UdkxDWEdIY21sSzlJMUUtUDNpeGphX25NM2szN3VISWRTWGItVU5BS0xLWWxIaHVKamFWWVRKVEk3MmRVUHIzUQ?oc=5",
           "source": "FedScoop",
           "date": "Tue, 01 Dec 2026"
-        },
-        {
-          "title": "US Finalises GENIUS Act Stablecoin Rules - East & Partners",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0yTHZiYmtYeGEwcncxM0w0Vm83VVhtU1FYTldNNGdwNTYyMDdQbnZzZWhUalZWUFU3UDFUSmxMdkJDNHZsTXNwZndaTnJ5SDJqdHhaRGRDNVAxNjdXUm1aYVdRRHFEUXNnRHZsbTB6SGh0ek0ybDF2Slh6RjNDZ0k?oc=5",
-          "source": "East & Partners",
-          "date": "Thu, 22 Oct 2026"
         }
       ],
       "newsSummary": "",
@@ -3434,7 +3434,7 @@
       "committee": "Banking",
       "stage": "Confirmed",
       "date": "2025-06-12",
-      "daysInStage": 543,
+      "daysInStage": 544,
       "floor": "53-44",
       "committeeVote": "",
       "committeeKind": "pending",
@@ -3481,7 +3481,7 @@
       "committee": "Banking",
       "stage": "Returned",
       "date": "2026-01-03",
-      "daysInStage": 338,
+      "daysInStage": 339,
       "floor": "",
       "committeeVote": "",
       "committeeKind": "pending",
@@ -3528,7 +3528,7 @@
       "committee": "Banking",
       "stage": "Withdrawn",
       "date": "2025-11-18",
-      "daysInStage": 384,
+      "daysInStage": 385,
       "floor": "",
       "committeeVote": "",
       "committeeKind": "pending",
@@ -3575,7 +3575,7 @@
       "committee": "Banking",
       "stage": "Withdrawn",
       "date": "2025-07-30",
-      "daysInStage": 495,
+      "daysInStage": 496,
       "floor": "",
       "committeeVote": "",
       "committeeKind": "pending",
@@ -3589,15 +3589,15 @@
           "date": "Sun, 18 Oct 2026"
         },
         {
-          "title": "Treasury’s Market Challenge Backfires Amid Inflation Fears - Sharecafe",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObmhWdDVkNkM1TkFZaGx5bnRjRkhWS3pFcmVjNUJLMkpGZW1oczRwZ2w4ZFRjRHZ6VzZPb1BWRUFDQjh2OWtIVDNROWRHWkxvVUtMT1FWT1VqSW5keEJMSHZkMGl4elZpWVFNcmRqeHgwNTdSeUcxNGphWmJ1X1JxazJjLWgtajRROFFvdkhGY0ZROUlySzh6ZGxnRE9XUTA?oc=5",
-          "source": "Sharecafe",
-          "date": "Thu, 10 Sep 2026"
-        },
-        {
           "title": "Oil, bond yields and iPhone prices keep rising, despite Scott Bessent’s efforts. When do things break? - AFR",
           "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTWVOSDRGNURNdmNpcElBemIwcXVJZFFKTFlJRU1GVGRWTzNtWGJ2MGU3Qy1PeVd6ZUhLdVB4NEtpZHBYRmJfUWtIVzU2aHRiN1hwSlY5WTNRTTBoT3FVeTFBS3g3TWszcFJJVzV2VV9ITHBPTEc1Z2toWVhGQ0ZJeFpNTzduR1g2dzh5UHhuek11UmY2dGdhYWdUMllkRVJza21rSEtqT2FjTDQwbTQ4VkRLSEI?oc=5",
           "source": "AFR",
+          "date": "Thu, 10 Sep 2026"
+        },
+        {
+          "title": "Treasury’s Market Challenge Backfires Amid Inflation Fears - Sharecafe",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObmhWdDVkNkM1TkFZaGx5bnRjRkhWS3pFcmVjNUJLMkpGZW1oczRwZ2w4ZFRjRHZ6VzZPb1BWRUFDQjh2OWtIVDNROWRHWkxvVUtMT1FWT1VqSW5keEJMSHZkMGl4elZpWVFNcmRqeHgwNTdSeUcxNGphWmJ1X1JxazJjLWgtajRROFFvdkhGY0ZROUlySzh6ZGxnRE9XUTA?oc=5",
+          "source": "Sharecafe",
           "date": "Thu, 10 Sep 2026"
         },
         {
@@ -3656,30 +3656,21 @@
       "nexus": ""
     },
     {
-      "id": "S. 5820",
-      "title": "Pre-Payment Fraud Prevention and Treasury Data Access Act",
-      "topic": "Finance and Financial Sector",
-      "status": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
-      "date": "2026-11-20",
-      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5820",
+      "id": "H.R. 11149",
+      "title": "Correctional Facilities Occupational Safety and Health Act of 2026",
+      "topic": "Labor and Employment",
+      "status": "Referred to the Committee on Education and Workforce, and in addition to the Committee on the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "date": "2026-11-24",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11149",
       "nexus": ""
     },
     {
-      "id": "S. 4035",
-      "title": "DEATH BETS Act",
-      "topic": "Finance and Financial Sector",
-      "status": "Held at the desk.",
-      "date": "2026-11-20",
-      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4035",
-      "nexus": ""
-    },
-    {
-      "id": "S. 1986",
-      "title": "A bill to amend the Internal Revenue Code of 1986 to extend the temporary increase in limitation on the cover over of distilled spirits taxes to Puerto Rico and the Virgin Islands.",
-      "topic": "Taxation",
-      "status": "Read twice and referred to the Committee on Finance.",
-      "date": "2025-06-09",
-      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1986",
+      "id": "S. 5801",
+      "title": "Correctional Facilities Occupational Safety and Health Act of 2026",
+      "topic": "Labor and Employment",
+      "status": "Read twice and referred to the Committee on the Judiciary.",
+      "date": "2026-11-19",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5801",
       "nexus": ""
     },
     {
@@ -3689,42 +3680,6 @@
       "status": "Read twice and referred to the Committee on Finance.",
       "date": "2025-04-09",
       "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1364",
-      "nexus": ""
-    },
-    {
-      "id": "H.R. 1378",
-      "title": "To amend the Internal Revenue Code of 1986 to extend the temporary increase in limitation on the cover over of distilled spirits taxes to Puerto Rico and the Virgin Islands.",
-      "topic": "Taxation",
-      "status": "Referred to the House Committee on Ways and Means.",
-      "date": "2025-02-14",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1378",
-      "nexus": ""
-    },
-    {
-      "id": "S. 458",
-      "title": "Senior Citizens Tax Elimination Act",
-      "topic": "Taxation",
-      "status": "Read twice and referred to the Committee on Finance.",
-      "date": "2025-02-06",
-      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/458",
-      "nexus": ""
-    },
-    {
-      "id": "H.R. 1040",
-      "title": "Senior Citizens Tax Elimination Act",
-      "topic": "Taxation",
-      "status": "Referred to the House Committee on Ways and Means.",
-      "date": "2025-02-06",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1040",
-      "nexus": ""
-    },
-    {
-      "id": "H.R. 701",
-      "title": "REDUCE Food Prices Act",
-      "topic": "Taxation",
-      "status": "Referred to the House Committee on Ways and Means.",
-      "date": "2025-01-23",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/701",
       "nexus": ""
     },
     {
@@ -5764,6 +5719,18 @@
       ],
       "news": [
         {
+          "title": "Lawmakers to question Lutnick about chips - Northwest Arkansas Democrat-Gazette",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQzZfR2xieER0Qk9NTnFFaFJPZ2V5UjdmLUdkal9yTTlMclhqODRsMmMybWp5SVJaU2ZjRmNtUmQ4OEc0THcwdDNnejZjX1JoMHVCUy1QQkhKR0t1UW5NR25aRUNndlJRQVdEbUxIWHFOY09DUUxTejJiektuNEJhb3FUcVVpRlNNVy1FN3NB?oc=5",
+          "source": "Northwest Arkansas Democrat-Gazette",
+          "date": "Mon, 07 Dec 2026"
+        },
+        {
+          "title": "GOP Lawmakers Turn Up Pressure on Lutnick to Answer on Nvidia Chip Exports to China - The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObkxrbmg4RkdadTdCemxNeDFxeFdmMXE2S3JCLXBhX3llQVBUb1lwNVI1Q2Y4NGZJR01QelJjWC1fTGlzNGRFdTNwRmVwYTVmRkFSeVJ5N2l6QmdHNVUwNWZHMGhCRl9Ka3J1cU1TMThwX2w0UHNwRGRVY1FpMy1kTkVUQ0I?oc=5",
+          "source": "The New York Times",
+          "date": "Sun, 06 Dec 2026"
+        },
+        {
           "title": "U.S. senators from both parties blast Trump order to import Russian diesel as illegal - Tucson Sentinel",
           "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1Xc3BlRUFWZ2l0SGxhenJSUEZjQjBkYVB5UHk0eFQ2Y0U4Ri1kU1JaYzRTdEFMTmFqUjdCRlFhNE5fUVhCbUR1UG9sNW1BaGhXekZSSHdhZS1pRXIxdFRIeDZSbjlsUTFTVVc3V2Y3Ykp2UW9oY29ZTWJIOXg?oc=5",
           "source": "Tucson Sentinel",
@@ -5780,18 +5747,6 @@
           "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQYmNpaG1SOGgwMkhXNnhvLUNuck83NHBtandCbUtMeDRLWVJGRVBtdzE2NFVuUkZiNC1kZ2lhOVhYSEJ2eElxbEFJTzRMcEJVNFVtalVqUWY3SUxXbXlQc2Z4ZGtneThfOGdGNXlIRHVwOGFrSVF4eTBHMFZHR3N0cExB?oc=5",
           "source": "The Eastern Herald",
           "date": "Mon, 12 Oct 2026"
-        },
-        {
-          "title": "Tillis: Trump's Russian Diesel Deal May Be Breaking the Law - Newsmax",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMXZQelhtQ2pKbG4xXzB4WFhsWWNyNWgya3lrRjQ3N3V4Q19hYXdtdWVIUXVZZ3BZSmE5eG9GNnVtY19jd2dZUWRyaWl4M25iSXhTaWwyX1lUb3NNVU1jbE1KczhESjRxWjZYa2tiS1NwVjdmbUhsM3E0TlhmZUZaZU1LUDNRNHdia043d0lkQ1QxZw?oc=5",
-          "source": "Newsmax",
-          "date": "Sun, 11 Oct 2026"
-        },
-        {
-          "title": "Republicans Move to Block Trump’s Putin Diesel Deal as Legality Questioned - Newsweek",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1ma1Y5R2JiOTQwNFdrUkZYWjVlSXNZYlRocjVjdXpRNFBsTHlIWThQQ1p4MkZEQmxOa2xuenFMYmYxVm05V0FjRkwwc2RoNEt1bllIRDE2cVJuTHVBMEJ3aFlJWWY1d0tIR251RTYzXzFWalI2Q3lLX2Vn?oc=5",
-          "source": "Newsweek",
-          "date": "Sat, 10 Oct 2026"
         }
       ],
       "newsSummary": ""
@@ -6176,9 +6131,9 @@
           "date": "Mon, 07 Dec 2026"
         },
         {
-          "title": "Warning for Nvidia: Sen. John Kennedy Says Congress “May Have to Take Away” Lutnick’s Export-Control Authority - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUW1Ja09fWi1xaGJ0R010VnowaVFKUGdMVHB2TFVsOU1QRzVLdlZnOVQtNGkzLVQ3aDcwTExPUnY3OGZEZ0hqNEVlQkZlSnBpU2Z5RzVROGFCMUdZVnFGRU1EbDJPVXE5NWVRY3VwemNMNGMzc093ZGVLaG5lbHVoZnM0S1FlVW5XZFhPN0dQMXE5UHdoVS0taGlRY3I?oc=5",
-          "source": "Yahoo Finance",
+          "title": "Warning for Nvidia: Sen. John Kennedy Says Congress “May Have to Take Away” Lutnick’s Export-Control Authority - TIKR.com",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUlVja0QybVhCN0hJV0l3Ykx6cVdGbm5wU3VOdVVWV0YxZVVQVG1mbFRUYmtteVVERFZHM2FRUzBPbV91VzNjSDh3MExHMWRZSkhUYzRTOGd3TWhhVkl1bkJGOTh0T1M5YzFWS3VfdFFWZGh3c1hpUzFNMEpSYlhIdGZSUjJvNlNFclhCdUl2Rk50NXNhX1BsRQ?oc=5",
+          "source": "TIKR.com",
           "date": "Mon, 07 Dec 2026"
         },
         {
@@ -12655,12 +12610,6 @@
           "date": "Sat, 05 Dec 2026"
         },
         {
-          "title": "Andy Kim's $10B Innovation Hubs Act for New Jersey Tech - Hoodline",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMUNOb3E4V3JqRUtjOEduRjBYVGdkeXNDZzVGME1KR2lxX1M2bE04Y1lDZlhTbnp5N0hsQzJuM05OaGRyeHYwYUVVRDY0V0w2S1lvaTREOWhaOUo0UzRoSzNvRXIxa0RBQ1BfRWMySFdkMlVEOGpMVGxIQnB3ZzFlV1FUc01uN2VXenJ5NUZPeTFKdENJNUNFMENDQQ?oc=5",
-          "source": "Hoodline",
-          "date": "Sat, 05 Dec 2026"
-        },
-        {
           "title": "Kim Introduces $10 Billion Innovation Hubs Bill - Wisevoter",
           "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQanotaTJGRGh0NHBtdDhoUjhDbG9UMkZvZEZrMHdZbUtGNDZqRXJRMmVvajBJNnU1MjY5WUVGXzk5SFU0cGxSUEFGVGlXdWJ6SGhiWlp1X1J1b29EdnVzUHpGRFZjTXIwcGpXeXBmcGN2ZkRMM2dJaFh5OERxMmRnNzk3UFZEX1F2QnA5TFlrUVBlREVmODJkdw?oc=5",
           "source": "Wisevoter",
@@ -12677,6 +12626,12 @@
           "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQjFsYXViRmNwMnZsQjVubFBtdFN0X2oya3NtRTVsVGIwV0ZUei1kdWlYMzgtRXVtN3U4aHVjcERVNkxHMmxJVGJJM05NeEgxRThVTzZtdUd3a2VLdHBIUmt6QlN6REgtWnJwb1pzVnc1Ui15cmxnNFhfZjFjYWZhVFJGNGxQVTI2cEh0SWlhZXBFRFk5Z24wbTB0WUZpcFdNYWc?oc=5",
           "source": "Politico",
           "date": "Fri, 13 Nov 2026"
+        },
+        {
+          "title": "SRX Global Commits $1.5 Million to Launch Family of AI-Powered ETFs through its EMJX Platform, Partnering with Kupa AI Co-Founder Andy Kim - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdl9ad3d6T3BlVDR4OXd0QnlOWmIyRmFoenRHZ25yRzd2a1puamlnYU1OQllvZi1ya2lsS09WYlR0aDBCMElBN0I1Wm9sb0twQlY3WGVSejI2c0ZBMFRCUTlEa0RraVZ4REhvTzViU0l1Z3Vxb3p1aEtNRDFfR2tkcU1LQ01SQ1JKR011ZTJFN0M?oc=5",
+          "source": "Yahoo Finance",
+          "date": "Tue, 06 Oct 2026"
         }
       ],
       "newsSummary": ""
@@ -17542,9 +17497,9 @@
           "date": "Thu, 19 Nov 2026"
         },
         {
-          "title": "Fort Wayne area receives nine new Opportunity Zone designations - wowo.com",
+          "title": "Fort Wayne area receives nine new Opportunity Zone designations - WOWO",
           "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQODJXbDBNbnFuMzZlcHZuRHVvMkVxNUl0Z1hTaWZ3VWNJSlFxMU5Zeno2WmFueWtybWxUNmNiSU1IcTVuMzNsX0FLOEhJeVZtWGFuWXpzangzUUtaTkQ2eVRKbHVwM2N5MFBKaG5zX0ZSM3NNcXNnazhibEpncV9hSXRsblVZWV9U?oc=5",
-          "source": "wowo.com",
+          "source": "WOWO",
           "date": "Wed, 18 Nov 2026"
         },
         {
@@ -18366,9 +18321,9 @@
           "date": "Mon, 30 Nov 2026"
         },
         {
-          "title": "Johnson Bill Would Tap General Fund for Social Security - Wisevoter",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONDBMSGdUQTFEaVdEQ2lueEdCUDZlck91MkpDMGV1NlpNS1hkMnlBNURLeXFpNFBadWZiMUlOSkVGMUphU3BoQ0RWeENFbEJnTlNYNVM2dkRpcmRndkNsWC1qRUFoZzBYNEYzSEVKVDFKcXJGTmFjeENjM1d2YWdJcFB1SkF5SGlJb3BFQkhtMFpQMjBJUEw0?oc=5",
-          "source": "Wisevoter",
+          "title": "Johnson Bill Draws Debt Criticism Over Social Security Funding - Limapagi",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA0TmtvSGxfTU9IM1YzTHd0aTZWU0o2cEVjcC1ITHZGN2I3SjJtd2VhZ2lPcmhrVDBQN0s0RFlnaS1xMlV6cDVjakljWEh2d0dqQWxjV1ZSd0ZjdzhmVS1YU2g4UnpyY2twZWtkU1NyclI4X1U?oc=5",
+          "source": "Limapagi",
           "date": "Sat, 21 Nov 2026"
         }
       ],
@@ -18748,6 +18703,18 @@
       ],
       "news": [
         {
+          "title": "Lawmakers to question Lutnick about chips - Northwest Arkansas Democrat-Gazette",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQzZfR2xieER0Qk9NTnFFaFJPZ2V5UjdmLUdkal9yTTlMclhqODRsMmMybWp5SVJaU2ZjRmNtUmQ4OEc0THcwdDNnejZjX1JoMHVCUy1QQkhKR0t1UW5NR25aRUNndlJRQVdEbUxIWHFOY09DUUxTejJiektuNEJhb3FUcVVpRlNNVy1FN3NB?oc=5",
+          "source": "Northwest Arkansas Democrat-Gazette",
+          "date": "Mon, 07 Dec 2026"
+        },
+        {
+          "title": "GOP Lawmakers Turn Up Pressure on Lutnick to Answer on Nvidia Chip Exports to China - The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObkxrbmg4RkdadTdCemxNeDFxeFdmMXE2S3JCLXBhX3llQVBUb1lwNVI1Q2Y4NGZJR01QelJjWC1fTGlzNGRFdTNwRmVwYTVmRkFSeVJ5N2l6QmdHNVUwNWZHMGhCRl9Ka3J1cU1TMThwX2w0UHNwRGRVY1FpMy1kTkVUQ0I?oc=5",
+          "source": "The New York Times",
+          "date": "Sun, 06 Dec 2026"
+        },
+        {
           "title": "U.S. senators from both parties blast Trump order to import Russian diesel as illegal - Tucson Sentinel",
           "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1Xc3BlRUFWZ2l0SGxhenJSUEZjQjBkYVB5UHk0eFQ2Y0U4Ri1kU1JaYzRTdEFMTmFqUjdCRlFhNE5fUVhCbUR1UG9sNW1BaGhXekZSSHdhZS1pRXIxdFRIeDZSbjlsUTFTVVc3V2Y3Ykp2UW9oY29ZTWJIOXg?oc=5",
           "source": "Tucson Sentinel",
@@ -18764,18 +18731,6 @@
           "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQYmNpaG1SOGgwMkhXNnhvLUNuck83NHBtandCbUtMeDRLWVJGRVBtdzE2NFVuUkZiNC1kZ2lhOVhYSEJ2eElxbEFJTzRMcEJVNFVtalVqUWY3SUxXbXlQc2Z4ZGtneThfOGdGNXlIRHVwOGFrSVF4eTBHMFZHR3N0cExB?oc=5",
           "source": "The Eastern Herald",
           "date": "Mon, 12 Oct 2026"
-        },
-        {
-          "title": "Tillis: Trump's Russian Diesel Deal May Be Breaking the Law - Newsmax",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMXZQelhtQ2pKbG4xXzB4WFhsWWNyNWgya3lrRjQ3N3V4Q19hYXdtdWVIUXVZZ3BZSmE5eG9GNnVtY19jd2dZUWRyaWl4M25iSXhTaWwyX1lUb3NNVU1jbE1KczhESjRxWjZYa2tiS1NwVjdmbUhsM3E0TlhmZUZaZU1LUDNRNHdia043d0lkQ1QxZw?oc=5",
-          "source": "Newsmax",
-          "date": "Sun, 11 Oct 2026"
-        },
-        {
-          "title": "Republicans Move to Block Trump’s Putin Diesel Deal as Legality Questioned - Newsweek",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1ma1Y5R2JiOTQwNFdrUkZYWjVlSXNZYlRocjVjdXpRNFBsTHlIWThQQ1p4MkZEQmxOa2xuenFMYmYxVm05V0FjRkwwc2RoNEt1bllIRDE2cVJuTHVBMEJ3aFlJWWY1d0tIR251RTYzXzFWalI2Q3lLX2Vn?oc=5",
-          "source": "Newsweek",
-          "date": "Sat, 10 Oct 2026"
         }
       ],
       "newsSummary": ""
@@ -19572,6 +19527,12 @@
           "date": "Tue, 03 Nov 2026"
         },
         {
+          "title": "Has Anyone in History Ever Crashed Out Like Haley Stevens Just Did? - The New Republic",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVGp0a0ZsQ3hldHRRZkVmOENUMWVna2t1S0lJdnFSRm5IaUFiTFNXX015X3ZyaHBqNzJmV3NFSGRJanRNSUdiaWgyN1pmRXowQUpjV0tOWVgxNDBNZkhtRVZ5bFVCblJ0MXlXRzB5R0loWms3ejhlYXBNSW10bkQzY1ZuaHhHMFVrbExyTFByZ0V6S2s5OThEekVoSGtkYVpXVEFv?oc=5",
+          "source": "The New Republic",
+          "date": "Mon, 02 Nov 2026"
+        },
+        {
           "title": "Trump Team’s “Anti-Fraud” Announcement Gets Derailed With One Question - The New Republic",
           "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSWRtdVh1enczNFZseWZXVHdsbV82N2g5SEFEY0hQbnd6RVdRSjQtLTZ1aWFuei1uXzJoS0d1NTFJV1lkMFhrMXRWc3Bsa3JqazZoZEtTNlBBeTRhSGU5dHh0VUdqSVZrcWdYakJOWkdXb2d6Q0ZTQWhlY1IxUEhfb00tczdTX09UWTBsU29NcHFVT0U?oc=5",
           "source": "The New Republic",
@@ -19582,12 +19543,6 @@
           "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQWnN6LU9LckRYQl91TFpVdWVERDJ6SkxMNl91WXFJMTVMUDZwbGtpbEt2RllTQXJ2bFBqdzhDV1pRQ1g2djZObExaNjN6d3JzR3NXdFFXT2VKWjNIQWRKYkFOcWZwRE9NMVBXUERFY2pVWlBnUUltaTR0ZktSemVXbGpuWXBkLUk2aDhEZWwxSXVBUElERjNCWkhCZmk2UXBCUWsxbzlhbktOYU1IMm9VWVJhZzZtRTFRa2ktcUdFbV9VM1FydXczZVpzbnNQU3h0ZEJlaXB0eXlPQzdJaWdNdWd0WGpUYm5QdklHMFY4VVJwTjVoc1liQk93?oc=5",
           "source": "Benzinga",
           "date": "Thu, 29 Oct 2026"
-        },
-        {
-          "title": "Roger Marshall warns Democrats' $15 trillion tax plan would tank economy - FOX One",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaDdVaTU2S21zREZWT1M3YW55SHo0VDl4bU9UOUdnZk94cmVlaWhQRENYNkFkcXN0eVFRUUtqQVNKMWJMRVFqdkUtYWp2X3QzNnl0ZEowQnllQUF6OW8wR2hXazg3SXl3ZFZnWml5U29WOS1uWVRwa0lYTXI1T3hHamFIbUxrbWhjMzhzVVFtNzViVUpsOHBuaTM2LWdoOGNHMHNacUxNcXhhR0RtcUp4YzdMYk5qczFlWUo3ejZwOA?oc=5",
-          "source": "FOX One",
-          "date": "Wed, 28 Oct 2026"
         }
       ],
       "newsSummary": ""
@@ -21590,16 +21545,16 @@
           "date": "Wed, 28 Oct 2026"
         },
         {
+          "title": "An $8 billion Treasury break helped bring Meta’s tax rate to 2%. Now it has a week to answer senators about data center tax credits - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTTNVN09iLTlwbmhPN3h6V3VHeUpaQ0RVOG9ESVdUOUJOQnlacmdKOUQteExGcm0yeXotMlRtREtQMktMVjdoMFBOeERvaWtDSUMzWkE3aG5BbEZIYm02VHVidmpVY0FlcDVnVEJCbnI1WmlOM2FCTllCeWhXRW0xbUVwRXdheXZoS2JDRERFSk4tVHpJQXpvYzVFd0U?oc=5",
+          "source": "Yahoo Finance",
+          "date": "Fri, 23 Oct 2026"
+        },
+        {
           "title": "Senators Seek Consumer Refund Plan as $122B Cleared for Importers - Liberty Justice Center",
           "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdXN0ZjlRQnBjWmlyOWpBY2JvQ2FkbkVnc1JvWHRydWdiQ1kxOEVqY1JITWdRbHd5RmlqSldmcTJQQnQyaUZQX2QyMF9EbGFyNUJIWmRaVlVteW9DbGdIMVVjNXJRLVZPWUk0SjhCT1VYcHdhb2FzVTlaNDRtQkRLa1JVWElPcldHa0VhRWlWWjRHWWVRMWMyYllOU3BkVC03elVoWnU3clc1V1k?oc=5",
           "source": "Liberty Justice Center",
           "date": "Wed, 23 Sep 2026"
-        },
-        {
-          "title": "Where Did Venezuela's $13 Billion in Oil Money Go? Senate Democrats Want Answers - Latin Times",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONEs1cnk3Y2hSTDJiWUtnUXhUMVpXQjRyc0RmekIxOXk3ZzNIRHBqb05uSjZXeWpOa2NQQUNka1JZdjhvVXNuckJVc3JrSno3SUhGRG1WVUpCek1NY0tMdVkxUTVJbktFQ1JhdXZlejFtNHl2aWhDTW14YVR0RVpHYmtycjZtTFVJTXNpV2otdUtsYkNDZ2l6LWxvTnFJT3JScmdWZTFURnI0bF9v?oc=5",
-          "source": "Latin Times",
-          "date": "Fri, 18 Sep 2026"
         }
       ],
       "newsSummary": ""
@@ -23172,16 +23127,16 @@
       ],
       "news": [
         {
-          "title": "When U.S. Citizenship Starts Looking Like a Bad Deal (Published 2019) - The New York Times",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUVJ5VnJnOGJwLS1XMkZ6S0c2Yll3eUVLeXdDZERIVHlLbEcxbkNJdWZnUU1kYWtVcVhrbzFUT1pGR2RVZjIzcmEtUGlTeUNOOG1sN2VSeWNhVkVRcmtGWUNHSG0zMkZ5TnlYbVF1ZnJVU3BMdlZJc2JHbEpZVkQ3ZmxCbTZ4eVYx?oc=5",
-          "source": "The New York Times",
-          "date": "Fri, 06 Dec 2019"
-        },
-        {
           "title": "Bernie Sanders Gave Sacha Baron Cohen Impeccable Side-Eye On His New Show - The Forward",
           "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOekhvRDcxV2NlU25vbGhVOWdxOVNLeElibl9NSElfeGtyZ3JLWDJpNklqS0pIdVpqWWJKeUdiQ093WFdUVGFvOFBwajdQbExOOTRyMkJaTnpKaFN5VnRhVUFDYTVmQ0c0TURJdldSZlNhZFA1bktpVjF4Z25ZWDVlR0pwWFdOSzZvYmJacGVRX1Z0alJhWWRIQnRLdmk1U1E3NVI3U2xNRm8zZUdZbjRv?oc=5",
           "source": "The Forward",
           "date": "Mon, 16 Jul 2018"
+        },
+        {
+          "title": "Yes, Bernie Sanders Knows Something About Breaking Up Banks (Published 2016) - The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZ1FyTUk2MzE3T3VEUlNKMnRuVGdJWEtmRFRPazBUdHpLYUZIV0lIZWhJNDI5c2x4TWRkaVR4MjlwWTFhakpVWU5GbENnaTl2LW5oS1pDTThLSVpXNVRydDJpVFBXd1ZnMHFDZl9OX0tvalEyVkdxTXB4WmJibFkzSEtmMzFwMkZqUWRiV3RYY1lZaURJclM3UE5lVTNIYkhLQi1NeTNuSk4?oc=5",
+          "source": "The New York Times",
+          "date": "Tue, 05 Apr 2016"
         },
         {
           "title": "Roadblocks on the Route From Wall Street to Washington (Published 2016) - The New York Times",
@@ -24982,10 +24937,22 @@
       "votes": [],
       "news": [
         {
+          "title": "Poroshenko proposes Feb 24, 2027 European Parliament special session, US Ukraine Security Act - Interfax-Ukraine",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9fUmFyMFJHYmxXOC1ObEs1VER2OHhyQWs5TzB5cHdWUThxMEFpYzFkeWxhQjE0TGlpWkY2MDNZM3N0SFBDSEIzb3JwWnBTNVI1WUJpOUtpejIzQ0lUOUdFTWJHU1NvT2_SAWdBVV95cUxPX1JhcjBSR2JsVzgtTmxLNVREdjh4ckFrOU8weXB3VlE4cTBBaWMxZHlsYUIxNExpaVpGNjAzWTNzdEhQQ0hCM29ycFpwUzVSNVlCaTlLaXoyM0NJVDlHRU1iR1NTb09v?oc=5",
+          "source": "Interfax-Ukraine",
+          "date": "Mon, 07 Dec 2026"
+        },
+        {
           "title": "Financial regulators defend cyber practices as AI attacks escalate - FedScoop",
           "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQlJBSERHdGFsZXlfb2E2VGJZbmpET040YUxQOS1VSVY3STlTTFpZcGlpajh2WW95aGVSUGpRck5UdkxDWEdIY21sSzlJMUUtUDNpeGphX25NM2szN3VISWRTWGItVU5BS0xLWWxIaHVKamFWWVRKVEk3MmRVUHIzUQ?oc=5",
           "source": "FedScoop",
           "date": "Tue, 01 Dec 2026"
+        },
+        {
+          "title": "Honoring the life and service of Congressman Bill Archer - easttexasnews.com",
+          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPZW1JZUIzcTBPdlZObGQ0NWtma2dlR2FHelRpTkZwU0stazRtd0oyTmJVcWRoQS02QVNzSTYtUG8xNVV2ckRuYmFObDRtRlNhVXZHWU1YTkRFMnhMOHpZNkxPc3FrbU9LRWo0VGN6TllnVHdlWGd1NExTaUg2QTcxQkRhQzJvQjdWTWxsS1I5cnFmbG5rZW1pQ0k4bjI2MDl6cVpJdG02Y2F1Zl9TandsRHpEOHV6b0xWTXNsUEFDUmhXVTA5LWVJU0M5djcwU0szNlBvUVBIRVdlQ1hBTlV6NngzRW1nX3phcUhSSEFEUHI?oc=5",
+          "source": "easttexasnews.com",
+          "date": "Wed, 23 Sep 2026"
         },
         {
           "title": "How digital IDs may battle fraud - Payments Dive",
@@ -24998,18 +24965,6 @@
           "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQl9ReWc2cjFOcU05eGpTVDNCMW96dWQ1SDFyUXFVUHU1OUJNQnkyeF9zRnZaUlBsdXdROTR0OTVfRTJrbkwzNHQ1eXZ2SktFRUUxRTJqUEtIc2xpNnY4aHNYaFVEa1hVeEJRSUVEeFdkN3R1LXByS1VyRWUzLUVuUDlCRTNRck9yRDBsTkVQUjBBYWd3azFXZHVPT0dYalg0clZscmNUMWRmRW8wWWRVSmZvSkM?oc=5",
           "source": "Federal News Network",
           "date": "Mon, 21 Sep 2026"
-        },
-        {
-          "title": "Bessent catches 'hot potato' as Trump's 'political problem' lands in his lap: analysis - Raw Story",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5WVFlFSHFpQXJ6U21ZWlR3WFNoVVFqcTFRejAxbWltMUpjMmxGbk1BQ1YxRjdadkF0VjgwVGpKbThkaWMwZ3Y2NldwLWdLUXg4b3kzbUlCWdIBakFVX3lxTE5IVWoxc3p1b3VES1pJbDhKRXZkaERnQTBtR1FSQW40ZDg5UjNtN2o1ODREUG8yMlBwRGo3b3UzR2VmTl9VSG5pNlBuUWJwcVN3d3BMNlZjMkYtaURhQkFRby1LREc5LVFiT2c?oc=5",
-          "source": "Raw Story",
-          "date": "Wed, 02 Sep 2026"
-        },
-        {
-          "title": "Anti-Fraud Investigators at GAO Laud House-Passed Anti-Fraud Measure That Senate Strangely Ignores - The Washington Stand",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNZFh0aVh2UFVXV1llRGhDZ01leklBWVJhSnl4QVowUU5GNVJzcHpIeUsybE5hcEduLVUwNEFhTFlNMnhaUkpkMjk2UjQ0X2ZRMXducFd3UmZYT1JObnM1Z2V4UFZPcWNydFQ1MDM5bDJSNzd6ZndmTEEzMUcxbU1LRU5NTzEyd1JEdDljOWlvSDRBb25ueFkzT0dzSng0RTJjUEh1enpUczVuSW1aQWRTeWEyZFFKd3J2MS00WUp1VFdiNjJSdmI2Vk9NNA?oc=5",
-          "source": "The Washington Stand",
-          "date": "Tue, 11 Aug 2026"
         }
       ],
       "newsSummary": ""
@@ -25117,6 +25072,12 @@
       "votes": [],
       "news": [
         {
+          "title": "Representative Gregory W. Meeks introduces H.R. 10828: Prohibit Corrupt Russia Oil Deals Act - Quiver Quantitative",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPU2JJMElEc0RIcEJUMU5HaWNGRFUwNmxjamF0TGJsT0loc1FlMlQ4VUJXZTAyOUpzcnVGa2JWa3ZvNjVuNE16aHNKN3ZzVGtBd0U0TTdvZDlydjkxaUNnV3JTQ01ycU4za0Q1TVRLZFpNem4tWEFMMGJvZkVNQWlXN21QU2ZBeURNU3ZFYTJpWnBqamIyWTRaQlBLaTJNQ3JDMGpwWjFQQUs0MUlBMEowWlBHVkdfYUF2VlAwaWNHQk5WY0FvZ0E?oc=5",
+          "source": "Quiver Quantitative",
+          "date": "Fri, 13 Nov 2026"
+        },
+        {
           "title": "US lawmaker introduces bipartisan bill to block Trump’s Russia diesel deal - Firstpost",
           "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYmpxU3U0Q3huSDhQRnB4dTdSc0M5aUg0SjItV19VM1dHdFk2R0VyZ3ZYSHpncnhtMEJiRmNzN2ZaeGN0dmlweXNxT1pvbC0ySXUzWWE0VnRYMDE2bU1SU1hXcUpzQkYyb2pLQUNET2E0RGtLNWVuaG1vRXVRVUpMTkNjdDZZdDZBQXZXRGtFUENsQkdfOTBzWFUxR200UWw5U3hHY1VMcVp5RlJEWHRxUmIxeHpFWkVpd3Aw0gHAAUFVX3lxTE5QU3dkR0h5ZDFZbS0tVXZ4dWpmRHZ5REUtRUJwM18xRTFmRDdSdllaSEt4NGxDcm1oc2lnTzN6TmdYY2F4M1k0LXZnMjVacWVTNkFHX2p0cVg3Y1JBYW9JTzR4N2xqSkJ5VVdLa28ya05vemVPTTRQUTlYTy1QTFp3dFhOb2xTR3dQZGlrUFE3M2NFOU93NmxLeHpkaVVLVDZodEc5WjRJb1VMcVVNZ0JIYlVGWm8yc1RNOFo5MGdydg?oc=5",
           "source": "Firstpost",
@@ -25139,12 +25100,6 @@
           "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOS0hyR0pocGNUamxVc3Ezal9RRHB1LU5lQ2Vld3J6LXIxNnFKajl5bVZpckx6S3VVMWNMNjdoUmdwbU5jb1JGOERTa2ZYS3JDR3ZHV1RkOC0yMnNtTFlhZHJQemxhZERqRG9DSHFLQWdZaXZURkluWm13Z0JsVFJrY2FfOU5tMy05N1JVLVF1RkdtQzZuRHZsWWhaVUhMY3NLVVdnX29La1NoaUN0QnJLakVzcU1kOUU?oc=5",
           "source": "Congressman Gregory Meeks (.gov)",
           "date": "Mon, 30 Jun 2025"
-        },
-        {
-          "title": "U.S. Mint Releases Harriet Tubman Coins (Published 2024) - The New York Times",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5QLW1QRzhjV09xS01UYlF0dllrWHdnTDdhVkIta2JVSzcxVjZseUxYeEQ2Wnk1SGVkZVpJQ0RyVm5uXzNrazB5bDE1YkhlaE5HYkhZYWNlVUpDWTVMQXZoaEhlYkpfSnZhY3RCU29vUVZpV2NlVlE?oc=5",
-          "source": "The New York Times",
-          "date": "Thu, 04 Jan 2024"
         }
       ],
       "newsSummary": ""
@@ -25231,10 +25186,10 @@
           "date": "Thu, 28 Apr 2022"
         },
         {
-          "title": "Terrorism Financing Task Force Releases Results of Two-Year Investigation - House Committee on Financial Services (.gov)",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUmNzZVU4R2tPUGdKTFpTaGFKcDBLWmNvbzAyaVc0RzNacWNSRFpmSWdyNDdHcDNGbzROUE9mYkxYTlFpbUN3cmRabFQzMTdZb2xlZkhXbjJVMTRlWGcxcXhuTXZKb2ZWVnVXNXZmUXdmcERuM2M3ajNnQWxjTGlNd290SE8?oc=5",
-          "source": "House Committee on Financial Services (.gov)",
-          "date": "Tue, 20 Dec 2016"
+          "title": "Pressley, Lynch, Colleagues Announce Legislation to Develop Electronic Version of U.S. Dollar - House.gov",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWHNtVy1uZURNWUpkdHNYaW5OYzNmSHVFTFkwTmpIcGZBRnNVYms1bWl2cWVsc3N6RFNQQXQyQkJTQmV0d19pZ3ZHQVBnOVlBSy04WDJQalM3c3ZSb1RUVlJ4X2xEQ0h1dGJyVnNuUHZ0TXVhZ1E0NmZhOXVjdS04c0tQMktnSUViZ0FoNV83TW1CcUxKQ0phOTJFYW5NV1hsblRVdzRHcW10bXZqMkVCRVZnOUNSdw?oc=5",
+          "source": "House.gov",
+          "date": "Wed, 30 Mar 2022"
         }
       ],
       "newsSummary": ""
@@ -25258,6 +25213,18 @@
           "date": "Fri, 04 Dec 2026"
         },
         {
+          "title": "Press Release: Andy Barr Highlights USDA $8 Billion Farm Relief Program - Quiver Quantitative",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNEpEQm1zbGZEeE15emY3MHZEeE1YbmU4cldHZXdrcFNndzRmazFrWEkzT0d4eFdrUE1pYmM5WE42MDJ4VmIwZ2ItUEtweXBHaHk1c0hPRTBnbDZ2VWxPdi1ReWRGSU5ITENMSGUxUzA5QzA2QnhCcWk4TW9XNjdTS1RfaHJBWWhYUWJGNjk4X2hmRFpieGhwNG9zNkt2cWJWd3A3YUpxVHFrRzZQ?oc=5",
+          "source": "Quiver Quantitative",
+          "date": "Tue, 20 Oct 2026"
+        },
+        {
+          "title": "State of the Race: Despite Barr’s favorite status in KY Senate race, Booker pushes forward - Kentucky Lantern",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVVhnSGxJNGRPcTQ0eWw4SkdLancxcGNQYU1YaGhPZWtSVmFkOGNQUWpMNFllN0FHanBKV2kxRElHNFNTSE1rNzJBOXl3dklwY2ppeHZGeW9Ga0ExelhrVmx3TXZjc1BCU0NKVzNmUHg3dnZNY3ZkT2VjVVZhdXlNYzJaUVpqS0xrcEY4ajNFZlNkeEtSQS1BREx2ZGpsRXFTZlo1Qjk0UW9RNWxGS1l2bFRUNXpaN1pQNTVTWXVaRVRVS3BFSGc?oc=5",
+          "source": "Kentucky Lantern",
+          "date": "Mon, 19 Oct 2026"
+        },
+        {
           "title": "Exclusive | Trump regulators vow to end left-wing ‘shakedown’ of US banks - New York Post",
           "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbVNPNURHWFZMSnViUi1XR281LThHbXJVRUZ5Y19hUWx4eEs4VURqM2RZN1pGWHFtWnQwM0RodEctQ1U1V0hEbHhSUThRYlpXeGlvWThtamNTUVZJaW9hTXRPVDFEcEhDcW1ZUTZQc1VsUTFlS08xMDFDa0RMTjFraEI1RjBTWFZ4ZnhJRzVCQy14dk1Rc25fbVBzQloyVXhm?oc=5",
           "source": "New York Post",
@@ -25268,18 +25235,6 @@
           "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOYlBCQTA5Y0hzbXBFaVg2VDAyYUM5TTJNX0FydzAtSThyUmdfaXN2TjgzazFGWjNub01IU0JPaWZrX2NueGRhN2pnUVVTZkMyUVRLMHltVWRaWHNzTmUtMnNvOElpX0YyWktycjFGZzJsOWp0WGIzWHBxTnFkbVQtTUpGZ1RaQnVBY290RGZEdTFEWlRkT09kOXROb2FlMGhSdFBqaXZrVTJkMlVvQThIS29CYlN1Ti0yQlkyVg?oc=5",
           "source": "Quiver Quantitative",
           "date": "Wed, 29 Jul 2026"
-        },
-        {
-          "title": "Bipartisan bill sponsored by Barr would set federal hemp regulatory framework - Ripon Advance",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTF9lWXo1Y29XWUZMRTUwc3ZmLW94WlA0bTduQV90ZzktVG1ESEdFWXNGb05QbklKdExzbTRoTmlhd0YweXcxLWNqY3hHUDRlVTFQcnJHb0I1Sm85MzN0MWhIbzVrdWY3UE9yc3I4MTBSWURzS1B1aUlpQWNXeVR0R1hQWjFnbXF5VGlQeDk1eDE1WTEzZ3NRMUxYLVNYYlhwRmtlZUo0OXFrMDJ1Q2VwdQ?oc=5",
-          "source": "Ripon Advance",
-          "date": "Fri, 24 Jul 2026"
-        },
-        {
-          "title": "NTRA Calls for Restoring Full Deduction on Winnings - BloodHorse",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZUljcDZXR3ZHMGlISTh2S1liNEhRd0liSFZVS1laMGJDQ0d5VGhGeEcwTVI1REg2dTJ5NW52UWxEbEVMQ09pQU1IWDVTZFc0ZEg3dUcyU09yYkFyTGlnWWlRRXVWZmJmTUh4ZThDNEphTEo5dExiS3JDcEMtbk1OVlFaNmlOalFfcWlTR1FpUkRhdTYzb011SC1SNXJET09wNk9mc0VwMGkyajg?oc=5",
-          "source": "BloodHorse",
-          "date": "Mon, 20 Jul 2026"
         }
       ],
       "newsSummary": ""
@@ -25297,10 +25252,22 @@
       "votes": [],
       "news": [
         {
+          "title": "Trump Administration Removes 7 'Defunct' Iran-linked Tankers From US Sanctions List - The Times of India",
+          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPdWZ3Sl96bnZNMmc2Ny1qaFJGWmJkQ05YZm5wLWJJa3lFUFZhYnctS2ZES0Q0dWcxdWZvUl9IQUE4OXhtZ3dzWllJMnJOcmNqci1kTUlWOVByQTFJZ3M3TTNZMHE0R3hjRUpFYUd6Szk5MHRVWEJHTUUwUGlkM2lyY3dTUXN3dDJrNWpHenV2WHJlNm02Z045RHZPNWFKcHhwWDEzeU5xd2JzWDVOUWRNeUVYbkNQYThhWlBFRG9ONGEtNzNhVVktc3RzS2lJTVJ0NWVfa2JPVmR2VVBwb1A3c3lQdm52d3NCQ0hCUEMtc1FjS3F10gH6AUFVX3lxTE1jTTlVbW5TZURrZ1kzQnpRUkx1djhBbVBZWmR4eGVHWEttOFdScU5lZ09ibGFOZWxiLUNDeDBfbGY0N19zVHc4S2pQVGVZdXpXaERhbzBtOTNpUjBackVrSlRqeFNmYkdydmREd3oxOW1hLTdFT3RuM3N5VUdtX0JxeUtzWUhOSUpZRjZLaUhlMFBSb1BLal93MzRWaE9LZUtVdHFacGhiU2E5dDVfWFhXUFg5eVRVb002Uk9hZ0NwdGJHeDRJa0hZUVBnanVHNm1JMnBxSkNlVjZwb1haaExaUGwzMEJ1bWhLM0FES1hnZV9YTXo3NTFvZHc?oc=5",
+          "source": "The Times of India",
+          "date": "Mon, 07 Dec 2026"
+        },
+        {
           "title": "Indian bonds brace for a rough week as US treasury selloff sends yields soaring - The Times of India",
           "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNcXZXcnJtX1pPbXlMN0lEQ1ZfUV92YS1LNTFpRWkxdXhGbGs0a0xyRUpxTmVlakZiX0hLM2UtMUNTX21jakU1TjBhUjBxbkE0cDZhREd1TUxIbmlaUEtlR05sWGpjZWx6bTl2ZXkzLWpZcDRfWWVueG9PWjhBNjU1OGFaOTZBQ3FoUFN4RS1wRzhhMnpSTTZkY1N5UFRJdkxaSWNubzBJUTc4YmtJYThkVGptZFoyS0ZjU0dVUjVrNXQzX29tVG8xbXZPY2hkclplRml6VDRWR21Wb08tLTQ4cmRYeFNnUVFBYXI2YU1sVTJvSGF4Qm9JZ9IB_gFBVV95cUxOMXZ0Z3U3SXVSYi1ldk51bnJKN3Nnb0ZOX19VVXo0WDVwRUs5ZGNucEp3Z1ZJaTJpblpWdWh0ZVQyZ2trZzhaUDlKMXNoaExkSXNfV1J4ejJycHNaeGlXaVZnd0pUdWJkblZlU0xUUnRoNDYwXzhuQkc1ZWJkTzI1WmlsNGlPUENvRjBaQjdlQmtaNGhLNFJUaHlkbV9JN0JGbWMwMHBoU2wwOUFON3FNdFh4b2dNV3pxZXVoaUh2TWdPRDdoNkVWQXV4QnNtU0daRkgtZ1NFdG1DRXh4Zm1haHFQTGVLbVBaM09jZGxHcE9EVjhJZHFWa01Ic3ltQQ?oc=5",
           "source": "The Times of India",
           "date": "Mon, 16 Nov 2026"
+        },
+        {
+          "title": "Congress May Be Broken Beyond Repair. Lawmakers Told Us How It Happened. - The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5HcFJodnBweHhVTEZ2TkRnTGdtaXQyZXhfMFM0bS1tSjZ2cllMSUxKQUtETFp3R1NFamdISW85RkhhLXNYZ3RsVmJXX0trZDI5Z0tYU2x4ZElUMElYakw1T0lKbmpzT2FTdXJYTC1wRGxCaTRER1FlSlB6alI?oc=5",
+          "source": "The New York Times",
+          "date": "Tue, 06 Oct 2026"
         },
         {
           "title": "Ranking Members Maxine Waters, Green, Foster, and Sherman Blast Trump Administration After GAO Report Raises Alarms Over DOGE Access to Americans’ Sensitive Data - House Financial Services Committee Democrats (.gov)",
@@ -25313,18 +25280,6 @@
           "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5VN0xjVF9YZkFvdTJoNTdQZXF4dDJxSmJZWFdXLXNjYTlVZWMtV0NTZUI2ZldTcEZLbmNNMGtEMVZBLVd2YWV2djdNd1lmUldNeEFXTU53dTRIOGVZR25FQUdWM19FU0RWT1lUOFVOUGowcWdpWnVEeEpR?oc=5",
           "source": "中華民國僑務委員會",
           "date": "Mon, 21 Sep 2026"
-        },
-        {
-          "title": "US representative urges Washington to back Taiwan’s IMF membership - Taipei Times",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1zb3JMSW1TUk5LMkVxeXZMcm96ZFk5T1E5a1U2VFo5MVQzeHY2N2Jlc2Yxb2k5VUljT3lfQmhYUzVMVE52VnZOZldTSTl3WTBrNWYzZ3lOTGxpaUJqQ0ZKcUwxaWVUUjI3OV9oUmJpbnpqMVpFcF9FQ0tR?oc=5",
-          "source": "Taipei Times",
-          "date": "Thu, 17 Sep 2026"
-        },
-        {
-          "title": "Treasury Rethinks AML Rules for Banks That Know Their Customers - PYMNTS.com",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUzlvUDZXdE9ubWp2aVktQjBqZEhJcWlhWU9QWnRpbHlOeVlOUFFURmtZZHd0NmMzdkFBLXVFOXZfcU40RmV3Nm1mdEdIdjVPdjRtdl91VDhBSS1zQ1Q1bDJ5M2ljTXRndFZLVlI5S2RETzBiTmRfdnhiNkI0a2VNUldXU1BHWHI0b25NU0NGa2VSSG1JaEl4enZUZmU3em5GNzBqRzQ3VFR5aU5DWi1OTkoyR18?oc=5",
-          "source": "PYMNTS.com",
-          "date": "Tue, 15 Sep 2026"
         }
       ],
       "newsSummary": ""
@@ -25432,6 +25387,12 @@
       "votes": [],
       "news": [
         {
+          "title": "Midterm Election Results 2026 - KNSI",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4xRlgzN3EwSTVISXpZRjhQaEtRV3dvSWRkbjhSY3RZR2JPOV82UDBKbGNRWHRmNkN1ZnFVLV9jYnlPTGFnNHAwb2NYYVBldGRFdEd3dU44WTFIdTU2aTdr?oc=5",
+          "source": "KNSI",
+          "date": "Wed, 04 Nov 2026"
+        },
+        {
           "title": "2026 Central Minnesota Voter Guide: Key Races, Candidates, and Polling Info - KNSI",
           "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNmtWemZuUUpRU0FzenJHVGVGU0EwcERNaUp6ckZaLXNaaGxUNUdTWlY5Z083bG5vS2hFMS1EMmhsUnc5Wm8zMmJFdXJoUnhpOGdXaFdOWXg5UklzWWFXNjVKMkJjUTkzOEgzUkt2TE5SSWxEY3liTTNidzd1dEtEWTdXcGVTNWJTRnJnMmZ6UWRMRHM1ZW9pcjBDM2JXekVNU1g5RHhkUEZHQQ?oc=5",
           "source": "KNSI",
@@ -25454,12 +25415,6 @@
           "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOU084NURnYmNReTVLY21nanRhVkgwSE5ZUnFPVW9QNFZCT3lXbG5FYzUwN3RnSVNNNFowbmN0dWV3dXNuVllkZWVQNE5IMWZVa25ac3VYMXBxeVN0bGYzV3hlb3NaNmxHeTBEcl9ZU19TTG9fRjQ1a3BWQTBkZE9aOA?oc=5",
           "source": "5 EYEWITNESS NEWS",
           "date": "Thu, 08 Oct 2026"
-        },
-        {
-          "title": "Trump, Republicans Focus on Democrats on Day One of Dallas Convention - Inside Elections",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQS18wTTJybS1yY0VGUUMtYUhoR3EyRm9CWkRpNDN1dWJQTDRaSWhtWmh1WGVuY3ZlV09uVTZzTTdFNlNVZVFIUjdpQ2dPRnhUYkswbE52TXNDMlZuRTRXYVRubnYtUXRCYTJrRXk2UnBpYkcwaWRoUUYtanRzUlM1a1lQTDJaYkRQYWFGLU1SYTBVUQ?oc=5",
-          "source": "Inside Elections",
-          "date": "Thu, 10 Sep 2026"
         }
       ],
       "newsSummary": ""
@@ -25675,10 +25630,10 @@
           "date": "Fri, 09 Oct 2026"
         },
         {
-          "title": "Democrats pressure Treasury to reconsider placing Tubman on $20 - Spectrum News",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVF9oUUxMWXU4SHBOOUJSV2RCSnVFYVFERHJ4OHdrOUxCRWNCLTNyZThoWk9CYkk0ejROTzM5cDM4b3I2ZzdvR3BWc1N6Y3RUeF9BYmM5c3czdkQ0R2dDOGlCNWYzdDdWckl0LWthM1lWblRtVi1rQXFjNGRXTUhlbVR1b2ZZSmU5b3Y3enBjSWhvNUE1ZzVsRGZrQXVURnBkbWcyOVh4YUlSbHE5NU54S0hUcUZBTkhCRVE?oc=5",
-          "source": "Spectrum News",
-          "date": "Fri, 21 Aug 2026"
+          "title": "Rep. Joyce Beatty (D), Ohio’s 3rd District - Substack",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPYkxmc0J6S09xZVREaTM4dXF2NnNTNnJBVGJIQWJZS0FPNTQxd3lscm4zWlNEUktqQm1tQnlaRmMtc3dDRU9jNEdLSXo2Y00teVNJb1RsNzQ2Wk10d2NxVEplal9ubWxqSjJCZ01FRmEwMjlOUXVsLTh5OVUzSGVZd1lhdGQ2cS1sdGlkSnhzNA?oc=5",
+          "source": "Substack",
+          "date": "Mon, 24 Aug 2026"
         }
       ],
       "newsSummary": ""
@@ -25696,9 +25651,9 @@
       "votes": [],
       "news": [
         {
-          "title": "John W. Rose sells Alphabet Inc. stock worth between $250,001 and $500,000 - Investing.com Nigeria",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNaXo3c1gwdzc0M09RUE9PUG1UMVlSaVZBeFNOalR0SmVOQVpRcGNMQnpGWHluR3c0Y2N3NzJMN0dqZU5yb2VzZUUtc2Y1UmlhdHdNdGQtNFJXSW15T01JVHZCTm0ycFBNVC14eG4wMkJPV292YUZ6aUZvdWdxcVd1VEZYMVdaLTJMU3JWNUowWld1T0RJdFdMM2pJaGtpa1JxQnc0VW14VzlxN0FDcEtZZWFEc0hVTTczR2JScW9EYW1zS3l2em9oaQ?oc=5",
-          "source": "Investing.com Nigeria",
+          "title": "John W. Rose sells Alphabet Inc. stock worth between $250,001 and $500,000 - Investing.com",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNGpVNWRiLVVyTUNib0ZXQ1pZY2wzWjdzOTFRYlF3YjVxOVJmYTM2TFZWQkFUUE1xZ0RsRXB4NDNZODAwNkZYNUtkX3pGSVhNVmVIZlZ1c2lLUllIVmVVYnpCOERpbUplMWltT1JxblVkWUdGQmpYNTRXQm5TakNKOHB3bXU1NG5ya2U3WGk5QlJ1azBFV2tRdFR6ZXJ4dTl3U2ZVM2x4NVY5NThqZGZTc2Ztbld2Z05UZkdJbXVlWEFZeTg?oc=5",
+          "source": "Investing.com",
           "date": "Mon, 14 Sep 2026"
         },
         {
@@ -25723,12 +25678,6 @@
       "votes": [],
       "news": [
         {
-          "title": "Endorsement: Larry Cohen is clear choice for San Diego County treasurer - San Diego Union-Tribune",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYzRPZEFNY205QVJibEFjOTlKMmpONkRpYTNRc3gtUUNfQmcxejRUUUlDQW82ZWZ1RXlwZmY4RWRMQkUySEZTTzhMVTVRNXJteWdDS2xBem12N2NQZ1AzNmNOY3pwT3dJT055cEpFaDA3NE04UjlKMXBscWIzSl9wVVNnekp6WXRuU2pEUGstMy13bkFuLXZaSDFPeXpJSE5pRU9VWnFicEwyc0djTXBpbkxkVVJmS2FzQTQ0?oc=5",
-          "source": "San Diego Union-Tribune",
-          "date": "Thu, 22 Oct 2026"
-        },
-        {
           "title": "USDA CIO Sam Berry departs role to focus on farmer record modernization - FedScoop",
           "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQLVU2ZkFXc0ZOcGhvNHJ4MV9rcE5TeG9TNkF1dllKcG0xLWJMNmR0SWlrdDJLMXY3Tzl1b3k5WkQtWXE1LVVCZVFUNTJ4ZlFxTlNZMWR4WlhrZFg3cU9SOUdSc3BRblU5cVhjT0RZbWFYZHFJMW9heVZvX3ZweFFWYnN5NDd0c1RESmNLRU5POEp1aEQ5Z1RLSVAyMS1tMXJfbU5YXzEwX1pzV3pvZF93ZUlld0RyU3JlaGZPcngtMkJJYk1RcnlLUmlWajZWQTVqZTJOWllBRQ?oc=5",
           "source": "FedScoop",
@@ -25750,6 +25699,12 @@
           "title": "Treasury Secretary Bessent Says Administration Is Serious About $5,000 Checks - Investopedia",
           "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNllGU2JKN2ZwTUNwbEdJbVN4SnMwZHRUZktQRVd0Y0xBaFZrT0hEUVdldVd4WFJXYUcwUWFidGdsOG1OeUJicldDVUNCemM3S3JncTRVWnFpUEZFYWxBbTlRU0txWms2VE9NdDhrNktydXBIcUhGUk5CcnJyWnRhWUNOdXk5a0ptMkNiNmRCM1lIX3Npbm9wVWtXbHVKR0FoWGg4d3AxdGxUMC1p?oc=5",
           "source": "Investopedia",
+          "date": "Tue, 15 Sep 2026"
+        },
+        {
+          "title": "Treasury Sec. Bessent dismisses debt concerns tied to $5,000 Trump checks | CNN Business - CNN",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUXItUTBKLURuS1lmUS12Mi15X3lqcVlzaG9FX3ZpSHBTS0xRd3BMeEwweVZ2dkxiMWRXWnplN0JYZVhia3Z3MXBjelFBbVFaTW5IRlZaYjluR2phTmwxX3NIT2hhQ0dkOTRhVEdZcmQ2Q1ctcWVUNXhtNHJ4N2w4SjRRLWpFd0Zhb2FyRXhHZFlPejRCQVBJd2t1Z3pNM1R4cUZya1prRGNIbklLY0xKQTYzZGJKMGZCSjJzUFpOa24tX1U?oc=5",
+          "source": "CNN",
           "date": "Tue, 15 Sep 2026"
         }
       ],
@@ -25876,14 +25831,14 @@
           "date": "Wed, 22 Jul 2026"
         },
         {
-          "title": "William R. Timmons IV invests in SpaceX through SCH Invest By Investing.com - Investing.com",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSkhROEFzUV9TNTZvZEVlLXcxR1g4Z212azZCeVBQQ0p0QmdKWVlZSVNVRmFrbnhHRXhPdmJDRkozejVBampCRnNqakh1RnpWaW5JU1VlekQ2QlJuZktfRGVGX1h6Wld5NkJ0NEJPb3NUZ3B6ZlMzQmRnUXJxNjRGVVFwcU9IMnUyZHhJU2EzYi01WjQ1YkhSRDB1TUhQWUpCYm5QNHhoM3dmWHBRblhCQnk1TWg?oc=5",
-          "source": "Investing.com",
-          "date": "Tue, 21 Jul 2026"
+          "title": "William R. Timmons IV invests in SpaceX with substantial transaction By Investing.com - Investing.com Canada",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOYXlROUVZdUNCejRwZW1QeFpxTU9Ucy1xSWxKaGRmcUtrVGZQSjhCM2dWSkltZExNNUF3RFB4M0tsT3dERXdhMzhKd3JtLWcwTXB3Wm1IQnFvcmNwdW4tdGJCeXFRSkN1R0RjMWhGWlZkeWhtdVYwLXNGLUlfNVdweElDblJqSFlhdjVSNlRzSW9vS1FiQU9IRjkwQVotbW80U0c2WUFObG13S2FPUTdEaTJ3QUlXQlJWeGNZVGw3UW80aTFBUERB?oc=5",
+          "source": "Investing.com Canada",
+          "date": "Wed, 22 Jul 2026"
         },
         {
-          "title": "William R. Timmons IV invests in SpaceX via SCH Invest account By Investing.com - Investing.com",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQU24ySnhlNDJlZER5b2xlb2dCNWppMWNmTXdwN3BfQkwtOFNSUG9uOTNnWXNETGdPTlV1OGpaOTE1bmVOeWRMUGdSN1Y5MkZEMU9YbFhLWlhSS2dydEk0emwwQTltMlpQVlJLYnRoOE9zT2lGTmhMVlI4ZHA0MTBKQjl3YmpUSHk3R3B0RjM3LXFfeURMQ1pzeW9QV2hIOVlLOGphT2hmZUNaSGdnblhvUExpVV90MG41a1E?oc=5",
+          "title": "William R. Timmons IV invests in SpaceX through SCH Invest By Investing.com - Investing.com",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSkhROEFzUV9TNTZvZEVlLXcxR1g4Z212azZCeVBQQ0p0QmdKWVlZSVNVRmFrbnhHRXhPdmJDRkozejVBampCRnNqakh1RnpWaW5JU1VlekQ2QlJuZktfRGVGX1h6Wld5NkJ0NEJPb3NUZ3B6ZlMzQmRnUXJxNjRGVVFwcU9IMnUyZHhJU2EzYi01WjQ1YkhSRDB1TUhQWUpCYm5QNHhoM3dmWHBRblhCQnk1TWg?oc=5",
           "source": "Investing.com",
           "date": "Tue, 21 Jul 2026"
         }
@@ -26011,10 +25966,10 @@
           "date": "Fri, 06 Nov 2026"
         },
         {
-          "title": "Meg Hillier Presses HMRC Over Manchester City Tax Implications After Premier League Ruling: how 12 outlets framed it - NewsCord",
-          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQZzVPSTIwRlVHS2pPclZwdmtsUWVoUWctTjB0MTFkeWtlczQ1SHJKUEhXcTgxZVUwRVRxSEMtM0h1bDVCRDhUV2szRUxWUnpWMFI0aUtfWVhhNlpibjktaHQ2S3BHNjVHeEtGVVdRYUxyN183ZDNmbVJFeVFIa3FSVHFiS25mY2ZZZUFKYWZ3ZGJqZEVpcnJ4YkJZa004WDdZZFJGaDQ5aHVtemJMQmVNQlNhOUZ1SnVDYm95WG10Sy1sTnRTc2VabTZoSFd4WFNxTGMxYk9KNUdzZVVCZndrTm1uWjBQMjlmZFE?oc=5",
-          "source": "NewsCord",
-          "date": "Thu, 01 Oct 2026"
+          "title": "Trump’s handling of Venezuela’s oil money threatens a constitutional crisis - The Hill",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRkVLLTlKWEFLSzBjNFlRSlYzWXFYS1V5dXowLUxZcHpiYTlyZUZoVHZXM0JoYmZ1NHdMUlVvd3llRlcxMVpycnpNQ3h1cXY0MmpVaVh1VDlOVDZIcDFwR200cjA4OGJjaWFROVZhT05yeTJ0OHlMUmhEaHJ1Skh3dnN0TzROV2FOTFloOUNSbTjSAZYBQVVfeXFMTWZDTjJERDh2T1QtcjFhc0JCY0ExVWx2dzEyV2MzaWF0X0E5bFY3cjFwT09ET2Ffcmlrd2hpOGQ2cEhpOGhsNHlZT2xZWDA4Zk9ZYWZJTDRwbld2UWZCeUg1ci16MVJYZmtteDNaVXdMbDFES1dSYkk4bGtjOEd5bVB0Y0lvSlBoaVJCM3NJMkt3NFhYRXR3?oc=5",
+          "source": "The Hill",
+          "date": "Wed, 30 Sep 2026"
         }
       ],
       "newsSummary": ""
@@ -26095,16 +26050,16 @@
           "date": "Thu, 01 Oct 2026"
         },
         {
+          "title": "Bessent: US proposes AI incident alert system in talks with China - Scranton Times-Tribune",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQLVFKMjZOd3JWcnowX09QRWozRHhwaFgwUVlhOUF1NFlUZVZLTFE2NlVXU1lxS09FVkhsS3kwOEw1X2pIOGt1eTZja1AzRDV2S3NLemR5TTZuMUZRQll5dUNLZHUybUxqS1ZDZFB3SGZUcy0ycUdyVUU2N0NXS1hod2FUcw?oc=5",
+          "source": "Scranton Times-Tribune",
+          "date": "Mon, 21 Sep 2026"
+        },
+        {
           "title": "Congress Always Sucks, But The Histrionics Are About To Explode Like A High School Theater Festival - The Federalist",
           "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNZklVNEJ4bkdtWEZ6cGJZOEtBRzFBLVg2cEI4V2VXOEtlUHExQndJanc5b0NzRFQ3Mkxxd1h2MlJyWlhGV1hBUWR5OHdhNzBUWW1kT0NSbE11TlU1U2RBOGVIZUh6U1JXZ21XS0w4WWFuQWxyVndnUGdYQXBoaTA2VEdOU211Q3hwaENGOWEtMU9hMERvXzJMNnhuWDVFWFo0Z3ZhQTQ4TnhEaXRDQkNEZ3BJMVdDOUtFRUJNcExCc1RYTzVldkxPYklhaUY0UXFvNWc?oc=5",
           "source": "The Federalist",
           "date": "Wed, 16 Sep 2026"
-        },
-        {
-          "title": "Press Release: Ayanna Pressley Questions Treasury Secretary Scott Bessent on Affordability and Black Unemployment - Quiver Quantitative",
-          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQZW1ROHRVdms3Y0ktNWRvR3FyeS14ZGRidEFpYWNZRFJCbDJVSmJsbWlMcGZpTTg2TUhIOXMyT3NRTEd1UTlRbEQ1OC1Mb2dTeGZPTURRM24yYzdjc2RlTF9fUE5xMEVXc0RlZzVxVWNrV3d3OGhxUUVQOTd5LVo2LXVvZDJhQWtvWWpDNmhLanNmdGpRQUw0NWtIbmo2TDJGWm1tMWo4UF9sRXQ2UDRqbi1aWV8tVmJRaVpJODVtM2lxTHVtRDZhODAtMzdINTNkakhhRHdxNGtRZks1LVpqZ2FR?oc=5",
-          "source": "Quiver Quantitative",
-          "date": "Tue, 15 Sep 2026"
         }
       ],
       "newsSummary": ""
@@ -27039,12 +26994,6 @@
           "date": "Mon, 28 Sep 2026"
         },
         {
-          "title": "Treasury Secretary Bessent Testifies on Economy and International Financial System - C-SPAN",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNZ0drYVVlam5SVUJDWmlvd0dSLThlSHctZTRWSVhSamxWM0IzNmwtRjh3MFc0a0Q3and5QmpoVXRBSU43RktFcDRtdFg3ZnNRQmFQOVNFaWRHWmp4X045cUlKb2o2d0pQcFdkV2tGRDBnVHJKbjh1Z2NsT0VLUDhpSkFhNWdZYU96NGNybnNaRkNrZ2hudTgzZ2JudXI5VTFjaXNfaUM0dmpMekVpY29peWI5TllYXzZJMTROU1ZYWU9Obm9PbGZwTjhWWDRjTTBVRkE?oc=5",
-          "source": "C-SPAN",
-          "date": "Tue, 15 Sep 2026"
-        },
-        {
           "title": "Feds award grant for one Brightline station while another loses out - Treasure Coast News",
           "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOS05SS2dlaUNMOTJ2XzdldzI3R01UTmZtcUFQdWJUMjBkQkFhLXl2MDNoaUJwUllBQWN2RHM0OHd6cy1XZGpIakR6eGlMSTlmVzNDcVZhZ0piSlJpcmVCaVRiUnpqU2c2blVjX2Zfd0JCQzFocHlESW1VVDFHNndxWWlZQXIzTGNDemp5WW5uYVlVb0ZnWmNuWGUxUXdoVExDNU0yX2thS0MtNlE0SzlEVVMwUTF3RHpqQVFCbzVEMmlnYTVsNmRvZlhhaE9kVGF6?oc=5",
           "source": "Treasure Coast News",
@@ -27055,6 +27004,12 @@
           "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPN2JmbU9sdWlYcWl5V0cwS1ZWd19XczFpSktwTHBHVzB3VGtMNmVtRW9ELVlqU2ZfY3ZPdWVRNjhUeHd1aGZGQzRqdm9UR2NER08xejVSOHQ0bWZkRGtiakNpQWJJMUVoZHE5cEljVTg4M3c5eVhWbDM5dkYwcmNfTnlJMzZLNGJRcTBzY3lKR3pRQko5bmcxWUhVcU02MDF4U1lLVjlXSWxNVkVJYVZEbWNmT2dsYVhVRWtOck9SM0c4WlVrZEFyM3NONVB3UXpTdHl6bkxHRENoUm55VFBuN1NuM2xFX3dIdUEyMDhNS1FwLVZjWWdiTnMwV0RaRjVw?oc=5",
           "source": "Treasure Coast News",
           "date": "Thu, 30 Jul 2026"
+        },
+        {
+          "title": "Clarity Act Faces Senate Delays as Mike Haridopolos Pushes for US Crypto Leadership - tokenpost.com",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBlYWNDbEhhVTgzbzg5YTFsVEdWc09PM0ZWQUkwU3h1RzZ3ZzNhS2RPUTFLeXpVWnV2ZmQ1VUhqVHo4LUxFMkRfbWJxT1A5NldjTzFpS2dRV2Y1MnM?oc=5",
+          "source": "tokenpost.com",
+          "date": "Tue, 28 Jul 2026"
         }
       ],
       "newsSummary": ""
@@ -27573,12 +27528,6 @@
           "date": "Sat, 07 Nov 2026"
         },
         {
-          "title": "Darin LaHood defeats challenger Paul Nolley in U.S. House race - Yahoo",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTjItd1dyQUVxOUF5dHJvU2J4NEEyaXNvcExXakxsNFYwdEkzdy1FQ05MUTNveGhFc1RwTHFLN2ZVWmZvQ2Y4S0RGU2MwS200UWlnTFNoZDJ0SE5NcmtFM2Nxdmh2cVgxN0lsRlZDajB6TUVoLVZMSUk3WTBpMG9RRk03WE82cG9PR21MNXBCLWZVclJvQW91bGd3?oc=5",
-          "source": "Yahoo",
-          "date": "Tue, 03 Nov 2026"
-        },
-        {
           "title": "Rep. LaHood to MBN on Disarming Hezbollah: ‘If Not Now, When?’ - الحرة",
           "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE10Nl9fZ1ZYSk5GZjdxNFVhVjl1ZVBtWmtHSUZoQVBWdUtKSGswRFE2OFNLRGRCUkpfdWctSHpQeFM0QQ?oc=5",
           "source": "الحرة",
@@ -27595,6 +27544,12 @@
           "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZDRQWnpCUDBzNWdqMnhEeTYtaEtzODJPZ2hMdkVZcDdacmRvcUt6U2JxenVyNmxqcFdCaVVQV19XbE5NQlZ5S1kwT0E3Sl95bG1HOXVwdFdaRngyV21zZDBWNkdDYjRVblBLM3hiSTBnZklSUlJXc1Qzd1JGblVvUnlnaFNiY0hjd2hnQVhuX3k0UktwZkdQSW1kWWRLZGFWRHNFa05DenA1bkk1UGNZVGJRaw?oc=5",
           "source": "Arab Center Washington DC",
           "date": "Mon, 05 Oct 2026"
+        },
+        {
+          "title": "Lebanon Urges US Pressure on Israel, Seeks Army Support and Commits to Reforms - ASHARQ AL-AWSAT English",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdW1CUDRwS2ZPdW45OXFzRG9veW9valMwb3pOU1JKdjN4ZVVEclVkd0xoZEJoMWFTcGwxREZMbGpWYUFFbnBDNmtIY1RPNTZSY3liRklxWG52Ukdkdkd6aUZQek90Und0RjM3NEd0VTh1OEw5a2JWX0JXaWlfRy1QZ2VqWEZneHpBNTFyR3lSVGRGOGRnd1ZhTlpCd2U5TDdrZml6Rkl1Uk9rUXcxVmtaUTVBa2JhZVoy?oc=5",
+          "source": "ASHARQ AL-AWSAT English",
+          "date": "Wed, 30 Sep 2026"
         }
       ],
       "newsSummary": ""
@@ -27702,6 +27657,12 @@
           "date": "Thu, 03 Dec 2026"
         },
         {
+          "title": "Tapestry stock sale by Terri Sewell disclosed in House filing - Investing.com",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbzZDUjFvbjZ1c3B0LW4xa0lmeHhfQ2x6LWlsQ0dlcFJ6MGNDUmZYd20yQTd6V21TSHZJQUs5eTEwbExCMTgtRVVYalRES3N4Tkd2WjRRWXB5NEtjNkQwcTZEZi1OeDNCdkttVC1HQzVSc3RjZDF3dW9idFJYUDhsOC0xYVhUYnVHb3RDNEIzTHNIekpCcGJyaU1rSG8xRXBiWnR1T3NLVE9ldkk4Q3BLTnBibF9GNFAwdlE?oc=5",
+          "source": "Investing.com",
+          "date": "Thu, 19 Nov 2026"
+        },
+        {
           "title": "Doggett and Sewell Introduce PROOF Act to Stop the Weaponization of the IRS Against Nonprofits - Congressman Lloyd Doggett | (.gov)",
           "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSjlMMU1KVTczT2hrRHJZY0h2ZFR2SFVMZHl3NWVBRVlPLW15djE5d1lTUTdWMEgwWkxWZ2JITHlTLWVHbjE2Q2pmR1U5QjFVZF9iczNvcmdsRTYyUjJ0R3dBT20tX0oxTVVzbkV4VThUVGIzYXFhaE4tNVRXdUtMVHg2b2JETi1xSEJhdGtDZk5jUjZCdkRwaUx6UldHOWFscmdFQnFvRVNCZnpIZlkxTlNzWWp6QQ?oc=5",
           "source": "Congressman Lloyd Doggett | (.gov)",
@@ -27711,12 +27672,6 @@
           "title": "Doggett, Sewell Renew Demand for Answers as Trump Administration Moves to Strip Nonprofits of Tax-Exempt Status - Congressman Lloyd Doggett | (.gov)",
           "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNV3dYTEMxSjJRektYWVctamhGanh1ekFqRXc2ZE5qNGZCY1RadXJyckVEd29TQ3dLbjA3WEZrMV9ha05fakxwYmdvcUZnM1dFSGx0VzVGbDRHUGZvb29HRDZYTWFzbW44OXBZLU5Ja0kwS1h2WXUwQUhVWENMV21HWFRfREE1Vl9GWThJeVQ3RXVvY1I2WVlCcjJ2b2VicnEyaEFCZUxUYlhDeGM0U1lIOTI5eTk?oc=5",
           "source": "Congressman Lloyd Doggett | (.gov)",
-          "date": "Tue, 01 Sep 2026"
-        },
-        {
-          "title": "Press Release: Lloyd Doggett and Terri Sewell Renew IRS Oversight Demand on Tax-Exempt Status Questions - Quiver Quantitative",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQdzE5VWtGWkJJcWw5MHBXbk50blBZanN1QUpVWWloX3JPc0w2WlUtZzVNblc4dDYyaWMtLTd4MXpPSTl3dEFyQTk5Ml9LTzRRRE1ueGttbWcybnNBY2VQdE9XZnZkbDNBSVVKUHdaNlh5T2Z1MGxpaWxPVUxhbHRKT2U2Z0tXLTdNYnM4c0tINHNHR0F4bmFLN1ktRGNvbk56MzJ4OUE5YkdIRkJvYzdBc19LTGFyZE42LVpjTzZMam1pVDZDY3RxVVpYa2ZmeHQyeEQ1YQ?oc=5",
-          "source": "Quiver Quantitative",
           "date": "Tue, 01 Sep 2026"
         },
         {
@@ -27927,6 +27882,12 @@
           "date": "Tue, 27 Oct 2026"
         },
         {
+          "title": "Congress Should Reform Tax Breaks for Foreign Third-Party Litigation Funders - National Review",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTFBpNi0tNThOeDVJMVFFVnpUMndpQXZLaE14SXZrT1ZjdFlaalJWd2N0Q2lJVTBYWFViUVpvV2o5eDZBQmV6WmJ4ZkVteGxGMGg1X19mZENmQlktU2RrSVg0ZkQ2azNIT3FTaTJJSmRMQ3BlVWlEazkzZ0swbW1PeE1KVEpRNGtaY2Rz?oc=5",
+          "source": "National Review",
+          "date": "Tue, 13 Oct 2026"
+        },
+        {
           "title": "Treasury chief backs tax bill aimed at litigation financing - Transport Topics",
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE51RGx1Y0JyN2Q5TXZhaWkwN0dnaG5HbHhvcy1ZSnl6MWNQa2x1Rk5EM0VEdC1JZV9zRHI2aHV2T2RYdjJDLTQ4YjBUeU5ob0RBQ1pmWS1Walk1Umxka1pvdTBYcnlMMjZOMWFaNg?oc=5",
           "source": "Transport Topics",
@@ -27942,12 +27903,6 @@
           "title": "Kevin Hern One Step Closer to Replacing Markwayne Mullin in the US Senate - Oklahoma Farm Report",
           "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZ0NSdjkycXBPc1E2Y1MySWFPSlZnbl92a3ZNcHoyQlVHY3FRbEQ2UHVHd1VKZnNfOURwY0xwWUlBMUZDb2pEeGl1RFc5UGd5cmplYkpkT21PUFppcXc3ZFlZczh6LUItS3R0R2VmNUlBRHl0bWJWMTNhTXBxeHdUTFRYQkJNNm1RWnBxX1VRODE4NHRrUnBPajVnelQtOFRDNHRMRllCT1RrSjZPUG95c1JabE52YW9BTW1IMQ?oc=5",
           "source": "Oklahoma Farm Report",
-          "date": "Tue, 16 Jun 2026"
-        },
-        {
-          "title": "Live Results: Oklahoma midterm primaries - PBS",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOT0ZzZXEyanFtcVlhb184akhuM0FkczZuazdQWnBYdzJ4LWw2ZWR4dG1kcUdUSG5iaVZONVVJUTh3Zl9KdkRiUU80eUFmWkJIYUJCMnZDOGZ0VFBncFF3TDl1azJ2VHdOOEI5ZkRvWVlRSWlFMTdoYmJVaU83d1RyU1F6TdIBiAFBVV95cUxNRGxhM3pXRnJVeGp1aFEtbVV5R3pXWEUxZzZtcV9HSG9DQUhRa0V0ckFuUUhsUFVjajBnUE0tb2lyVTc2dFI5T0hpeFNvRXlGMWtvcUxJSmJWMmM5bjItMEhpMEVucEhDWVNQZ3B1UWxZcmtER1JFWDVYSTFWcFY5ZDJuTHV2TkNV?oc=5",
-          "source": "PBS",
           "date": "Tue, 16 Jun 2026"
         }
       ],
@@ -27965,12 +27920,6 @@
       "note": "",
       "votes": [],
       "news": [
-        {
-          "title": "Republicans Deliver Nationwide School Choice - Senate.gov",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSjdfVEpUa1AxNHl6RTFkVy0zQlU4ODRIOENfdHRKdHhrUkhnQXRUNDROODl2ODFJNE9CbXBqdTVKLWF4RW9vYUxNSUh3b25vbUVmRjQtQk92TzN1cnRMWVpyZG42U0ZRUTFiUlhSYUZZUTZhZ0E3TnU0MEhhWnJMQVRKdnNUWTZaWnhUdHBSQS1zWDJtQkZrUTdaTTNCX2pFOGl1cDBVQVFsc00?oc=5",
-          "source": "Senate.gov",
-          "date": "Thu, 15 Oct 2026"
-        },
         {
           "title": "The Milwaukee Courier, Wisconsin’s Oldest Black Newspaper, Makes the Following Endorsements in 2026 Midterms - Urban Milwaukee",
           "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQT0Z2ZFNrYkk5RXVsZzVibkNpbE9GTHFtWk5PQ3pvTTVIM3dqYjBuSGRjNUt0dUVwaExYa2JuT1ZvdzdzbzVEZGhvQ3dEWG5BaWtkZEFUMkoyNkx6bkpjUkJOVjk2V3oyODJiRFdUdkkyNzBSc3RSMk5ubU9aRHpVVkYydV9RQk1ENnpCZXJWd19JT0pFSjBUZ2c5MmxNdXRuX05tS0tlcVFMa291dFVZQTc3cWFzeV9ObmxBZWwyUG5BakRxVGp0SWxBOXVwcGlWdjY2UHdIVmdNdWJSTUk4?oc=5",
@@ -27994,6 +27943,12 @@
           "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRWdBU1JxcjNtdlpsT2V4RHlPZDVadVVQS2NtbC1MRFJXWng2NVg1dmQzWnlWY3VqVE9CT1VYeUpseGc5TkxFLXc0U0FiOTkyWHZKT29Id0RmRXExUXg1ZlNjZjNuQ3BGT1pqTnN2M1lLQlRsMXRCZkFHVDVWYThqWmxobV80LVBTV210ZlNILUFXZWcyNXpya3BnODRyczV3Unl6VElvb3V3QdIBrwFBVV95cUxOUURqUW52dFdXVjRLUk5ZcHAxUUZOb0VtTHEwTVdHaEt0OEtwZHRVRnZ5ajdvN3ZXRnZtS0FsOWpDd2tTbzc5TFNHdlp6OVFaZlhUdHkxUGdONjJiM0xkVXd2TDA2NTlsY2JDalowcWZTYnZuTmNwUU9nX1ZzUThrb2gwMkRNZ1J6MEhFanhjWmpnSUhvS095Y3NlQmdIcGF0dFFfN2NPd3ZFekVJU013?oc=5",
           "source": "ABC News - Breaking News, Latest News and Videos",
           "date": "Thu, 01 Oct 2026"
+        },
+        {
+          "title": "Democrats, experts call for revocation of school voucher program under adoption by states - News From The States",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOYWpuVXBuN0M4OHM4S3V3SlA3N2FWMkFTQjFpNzJzYkdtMW8teWlxa3ZQc0IyR01CTUdOMVptckVQM2pxRzNUcjk5bmprN0ZmYlVPSzRuenByMnhCVG40NFR0bnQ4eXd4SHVDSXVGb0VQN09vcUIyZzlOVzQtenRqZndBbzdsbW5BR2R4VkVlMEc0TzcxbWFObXUxTGk0bjVfSG5KQUZwMTJ4dkNUZmNONmtxLTIwa3E4SFEyag?oc=5",
+          "source": "News From The States",
+          "date": "Tue, 22 Sep 2026"
         }
       ],
       "newsSummary": ""
@@ -28324,10 +28279,10 @@
           "date": "Wed, 09 Sep 2026"
         },
         {
-          "title": "Blackburn, Capito cosponsor Prevent Government Shutdowns Act - Ripon Advance",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRFRGVzNqcDBxUm5GYnhSa3RoSk4ydTl4eDU4ZG50YnlYYWxFdkNBQTJrN2VrbTk3Qko1V081b1plRUUycDVHd3JpZjBfR1BSWFAwQk1tSkdQR0JsUjVZbmtMM0kya2g1Z0luM3o5c29HRW85Yk1oc3EzZlBHR21MYTZ3am5TZWM1Z2N1TEROZVlNODVVaEpRTQ?oc=5",
-          "source": "Ripon Advance",
-          "date": "Mon, 01 Jun 2026"
+          "title": "Mayor’s Message | Capitola milestones, project updates - Santa Cruz Sentinel",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSUQxb250Ujl0YlkzbVFlbnRQdTVOdFJiRmRNZndaR0tmSGZGc3o5ZGRVdG8yQ19MaDhNa2JWLUtyZm1rWC1CXzh4Mm9maE1vM2FPbnRRem9GcHVHSDhqWk9Nai1IeU1GOGlmLWtmVDVJdWE1SDlpWmNfMk51T2tSUFhlN3p5a21CVzVlcGpRZXdZc0hFZDlYVlluX1c?oc=5",
+          "source": "Santa Cruz Sentinel",
+          "date": "Sat, 05 Sep 2026"
         }
       ],
       "newsSummary": ""
@@ -28344,12 +28299,6 @@
       "note": "",
       "votes": [],
       "news": [
-        {
-          "title": "Tenney, Helming among officials endorsing Trickler for Ontario County treasurer - Fingerlakes1.com",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMkQ4YVNIaU1Eb0RoQnV0bEFOZFllVHA1SlRnRURXY2tEQi1WZlJFLXJTN0EtZ0hsNVF3OHY3N2REX3FPRGlHckF3bERqZ1dTNXpNNThfU1J5TnhaYkR2a01pbnI1NnpZQzByRkg1MDRKOFZxZ01aWnRhbG51bzdidVZhSWRnSEJON3I2ZlJMa19GcjB3UHFhYkRkZHdrLWVoYmxHdVI3N2JEQ0pEYnZWeE5KZl93TGhUQVIw?oc=5",
-          "source": "Fingerlakes1.com",
-          "date": "Tue, 20 Oct 2026"
-        },
         {
           "title": "End Tax Penalties on American Hostages Act: Technical Analysis of H.R. 9496 and New Internal Revenue Code Section 7511 - Current Federal Tax Developments",
           "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNdGh5NEFueUprZWRUejVSMzhYREtJSnZPN0h0SlFaV2FSUktoVWNYWjk0UnVqWWQ0SXRLSHc0M1JoNm1xaG5ES28wY3lXT2ktY1NPT3VwNmNJemI0OG50R09XTUUzNEFidEw5MDBua1Azc3hESnJNVmdXX1AtMU1nYmV0cTZzc215ak9Sdy1BeGZBN1ZOSDNZZ2lLUDJySmFOb0tac3BpZElLbldCS1ltMmdYWG9uMXVvdHYyVkRoUjM4VGZtOVJMVWk5aWxQOHU1RVdCcTVaVzQtdk5qYkFHOGxwUU5ucFZGb1RLUUo4TU1JWU9pT1YxVHZ5M1pvcXVETjVtQ0pFdw?oc=5",
@@ -28373,6 +28322,12 @@
           "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNVhlaE0zYkVNQXhvZXE0SzJHc2Y0TU5NRERKWmgxeEtScFJKMjNJbWxRQVZfRm91eWhmbDJ4NnZXYnRuajctZ1liWTNaUWdIWHd3YnF1OTdySUo5N0NwOU1WWHd3a0w1TGtMekFxUE4zTDk3Y3pTbjJGWUpWQklCeTRPRWZnUU5nNFNOWWVUR3ZQR2UxcWkxNlJGN2JCcVlIa2E0SVpwcFFmRjhidWRVbnY3UDFseDdBX2c?oc=5",
           "source": "Quiver Quantitative",
           "date": "Wed, 09 Sep 2026"
+        },
+        {
+          "title": "Mannion Urges Treasury to Resume Harriet Tubman $20 Bill Redesign - Finger Lakes Daily News",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbkhxVDIweHJGVmVwdFl6aDZvbmp1UjNWRm95blFsemtUQ0Q0SkZxNG5TM19uZ1V3THBqb3FLb1ZUeGcxYzlBajRjdndpRm01elNHTTZ5NmoxRDRnSExYU2w3WVN0NUhXSkVuUGxqWlNhSEJ1ZGU3cU4zZG1rckZCVkUwZmJ2cE5DaVNtZXR5cHk2N1pjZ0luR2lOeWF0ZGd4WmFKYV9fZGNDMDVF?oc=5",
+          "source": "Finger Lakes Daily News",
+          "date": "Tue, 18 Aug 2026"
         }
       ],
       "newsSummary": ""
@@ -28402,12 +28357,6 @@
           "date": "Thu, 01 Oct 2026"
         },
         {
-          "title": "Scott Bessent Praises Trump As President Who ‘Refuses To Sleep’ - Newsweek",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTTJLU0pMRThzTUozRWxEN2FxRlRVX0RMNGp0bUN1SUZpZEkxRWJJUjVfUmlzSnVTZU0ySDljUDU3RTlxUzl5UFdhbjVUeE4zQ3JGS1YySFFrVFVuUkZkSFkxcXlqeTFHLUNtWUxKQmpUclE4b3RYZFZaRTJINGtmb2ItQTlNZ0NPV3hUNFNVR1htcnNBcW5MTg?oc=5",
-          "source": "Newsweek",
-          "date": "Wed, 09 Sep 2026"
-        },
-        {
           "title": "Reporter Asks JD Vance About the U.S.’s $40 Trillion Debt. He Blames Biden Instead - The Mary Sue",
           "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOUwtYXNyanMzcVZtWHRCWEt4NS1SdlN5VW4teDk0RWd5dkdqRzVMa0tBak45dmpDRzVvV3pDR2hxeHhPbWhWdWtsYlpkbHZrblE1cUpUbktweUpvWlV3N2hkLWNoZkxDX19tcnVHVkF3eG50MVdka09oMkxMWkIyanlUUDBBWkRTMWdoRF9wamlKYzVmSXpmbzRZZVdvYTBWMzkweExvcE5vdEE?oc=5",
           "source": "The Mary Sue",
@@ -28417,6 +28366,12 @@
           "title": "Democratic Congressman Jimmy Gomez Accused of Sexual Assault - The New Republic",
           "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQT01LSjVsZFFhRGFkZlp3aEVqdlZ6ekZVbUZ0WERPUXd4RWM4ZEtlRWd3dU9HLXNsQkpmMFVucXd3SG1UOXRqRjQwSnVSdzF2c2VrcEZiU19iLXFiVlNoMlJpajFyX1UzckNKNU1FaXQzNng3cmtXeFBSd1V1NGdYVk9OU0o4STZKd3FLa3EtYzRtemtRWDBDUw?oc=5",
           "source": "The New Republic",
+          "date": "Wed, 19 Aug 2026"
+        },
+        {
+          "title": "Dems take the socialist show on the road - Politico",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPM3l6VWw2QmM5cFQyY1p6SndMUUhpNDdQQnFTdXUwMC1DN2lkTzJ1X241U0hTQTY4U3p4U1puT2RVQmZJbm5RXzdfUmJXbDhPamlhZldzTU0wa1QyRnRDdzV2Vzl4eDVXVklYRWdyalJmVkRKOEpNNzUxdjg3YUFLU2x6TGM3SWd2LXh5VVdJdlA2Q1FFT3pkY3VxUkRIX0NzTWQ1UHd1YXJsMnFNZEE?oc=5",
+          "source": "Politico",
           "date": "Wed, 19 Aug 2026"
         }
       ],
@@ -28648,12 +28603,6 @@
           "date": "Mon, 07 Dec 2026"
         },
         {
-          "title": "Thomas R. Suozzi Trading Activity - Quiver Quantitative",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOMkRkVFZETU5oQm5ROFc4OWNMQzR0a2hjVG5aRVE1dXJ0V2l5Vk40YnNUWWE5V3NoQ2piLXl5YlAyU0NyRjl4cWRmQ0FXT2toYmdqOTI0bXNHOTExU0dULWtjaHp0eDFRZk94bk9rOElVOUFValBBMzk0RDVNMTFfbTlOQUpNdzlaSXln?oc=5",
-          "source": "Quiver Quantitative",
-          "date": "Wed, 29 Nov 2023"
-        },
-        {
           "title": "Tom Suozzi Will Run to Take House Seat Back From George Santos (Published 2023) - The New York Times",
           "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBDd1RpM2VnTzBic2NnOTFHV2Fad2hDTDRISjFnR2ZmLXVaODAtbUpSTWs5RWZmSWlPb0tYZHBKNHZJZmFscDlMZV9PdFRNdzJsazdnellLbGVGcWc5U3ZqdW8zUDRzSkJXY21FSkt2Z205dGtUSHNNeC1pNFZMdw?oc=5",
           "source": "The New York Times",
@@ -28726,6 +28675,12 @@
       "votes": [],
       "news": [
         {
+          "title": "Malliotakis bill targeting stolen tax refund checks clears Senate - SILive.com",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaFVKdlp2SGFodDNiN1p0YlNzc0RiYWpIRl81d3dGT21xbGlyWmFmam80VjdiQ1ZNZk40a215bXVMc1FPUDFXakl1WW1iSTBvYTdPcGtqNlpoaUtubk5oaHp3Ujh0aTM0XzM5ZGVLZVlaTmtWaXUtN01KSHFfd2lDV3RZZXktY1ZwV0RxNFdfQVc4WGFjZlNXaUY4VnpqNDJEQWhDYjZLaWdXZw?oc=5",
+          "source": "SILive.com",
+          "date": "Mon, 07 Dec 2026"
+        },
+        {
           "title": "Lawmakers with ‘radical associations’ should face background checks, GOP Rep. Nicole Malliotakis says with new bill - New York Post",
           "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOcFRVRXdzRGFsT2hfSUZJcGJBcDNrcHpKNHhOanlPTmF1ZEl6WDEzMllwVUNHblhMYllMYXlBWGJFYUJTOGNBUkZ4VFh2ZEc5Q0YyMm5SRzB1VUZBQ0NiUzR5WTRQc3poTHV0QXJ4aWhVdU94eFpsZXAwOXV6aTFnV1gwQ3ZJTkkyS0JQbGEweDJ1TDVWeWdNdHpPblVfNTNwVTRFTTFfN0VtMWxKZlBQQ1c2LWdZR21aNktNcWgzWHRobW1ZVkF2UElKQ1B4SEJsZVBsdEt4QjJraVczWk5ZbXRfV1k?oc=5",
           "source": "New York Post",
@@ -28744,16 +28699,10 @@
           "date": "Wed, 26 Aug 2026"
         },
         {
-          "title": "Even Republicans Now Want to Save Hollywood - The Hollywood Reporter",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUEI2QVZ6Sm81cFNCczJXQzZwVjBzQlFfTlZqSk02d01iRkNha3FYSEd4eWNoc1lrX0twTTlDZzY4eHl3QXN1bjZ6M1lTSDVFNDZWOHc3RDlNNExsQTN3LVFpVWI1X1hMRHJpS1Qzd1U3VS1RRkRhRW9uaG1kaVY4V0pBODBTN2FiNU1YdzBrRUppaXk4TVZrOThuWUdHY0dveU0xd3o4UDRIaF9YMENVdTBHd1NrbXE4Nmc?oc=5",
-          "source": "The Hollywood Reporter",
-          "date": "Wed, 22 Jul 2026"
-        },
-        {
-          "title": "Malliotakis Rallies with Staten Island Realtors in Support of Capital Gains Tax Relief to Protect Seniors’ Nest Eggs - House.gov",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPU2pzanhfZW5JWTluRDVUeC1fRHNPT1Y4ZXdGUF9jekpyeVNRUEQzYXdRdWstdnJDQUVCc2VoS2tmdm83TjByaktJOTlrRm1JQTI5UUNCdUJtdEhkdUVRTXMwblNjdmJzR2daSzY4TWdpZXJOVlhCM3VqUkpjUzBYVUdlT3JxYXl1X29Zd1F0ZmQyQnJiVzRrLWM3ajdsdlNBU0N6YTNPNVJoOEVfZDViR3ZQbFdhdV8zZFFHV0swTDF4NFE?oc=5",
-          "source": "House.gov",
-          "date": "Fri, 17 Jul 2026"
+          "title": "The Jerusalem Post - The Jerusalem Post",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5RUzlZak02MmVuYURVb1VGdkJhcWdwdTBpQ3o3dzRPV3gxZmFDZ0daNl9HZjZaUzlUWTJoTWpvdXA5cXN2Y0tmSVBVRGZ3djV3VGFEbHJDbGk?oc=5",
+          "source": "The Jerusalem Post",
+          "date": "Sat, 08 Aug 2026"
         }
       ],
       "newsSummary": ""
@@ -28875,16 +28824,16 @@
           "date": "Mon, 26 Jan 2026"
         },
         {
+          "title": "Taxation & Representation, Dec. 3, 2025 - Brownstein Hyatt Farber Schreck",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5HSmNrS2p3UGFwdnRjbER4YlQxTk01czFIRDVHaG9IUEdMVWk3bW5Lc0Jsc1VrQVRlQk51S1djSWRrYnA1YzZiempQZFhZa2JiNkdQNDRYd2NhblRmZkRiTHFwalZFU0xWMjk0SlliSUtidw?oc=5",
+          "source": "Brownstein Hyatt Farber Schreck",
+          "date": "Wed, 03 Dec 2025"
+        },
+        {
           "title": "Last night at Cafe Milano - Politico",
           "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPLVg4ZXo5SnpUczFEZVdJZEZnU2FlYmtyZnhiaDlBaUJFVEp1b2M1dWF4UF9PWWFLUXNUQzVGTm5qUHlzZWVndHBxLWxwdWRvcmNfN3lFWUJsT29RQkZWZ2wyd1hFdUs4SkI0X2p2bjFJaW01eXRSN3RKZk5Jb2RtdFhDRTV0VzVranphTy01aTZ0QVJWQUE?oc=5",
           "source": "Politico",
           "date": "Thu, 23 Oct 2025"
-        },
-        {
-          "title": "House bill seeks AI boost for IRS to flag tax fraud - FedScoop",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5LcnJZMWx0V0ttY1NqSk1jTU44TS1ULUh0X3BxUFFpQV9KckJ5UnFrZlJYek1YQi1fd2ZPNEMtbks5NnBqbnMxc2FJeUM0WFRPREY3T1pGTVQ?oc=5",
-          "source": "FedScoop",
-          "date": "Wed, 20 Aug 2025"
         }
       ],
       "newsSummary": ""
@@ -28937,133 +28886,16 @@
   ],
   "changes": {
     "nominationsMoved": [],
-    "newNominations": [
-      {
-        "name": "Peter Metzger",
-        "role": "Assistant Secretary for Intelligence and Analysis",
-        "stage": "Confirmed"
-      },
-      {
-        "name": "Derek Theurer",
-        "role": "Deputy Under Secretary of the Treasury",
-        "stage": "Confirmed"
-      },
-      {
-        "name": "Jonathan Greenstein",
-        "role": "Deputy Under Secretary of the Treasury",
-        "stage": "Confirmed"
-      },
-      {
-        "name": "Jonathan Burke",
-        "role": "Assistant Secretary for Terrorist Financing",
-        "stage": "Confirmed"
-      },
-      {
-        "name": "Chris Pilkerton",
-        "role": "Assistant Secretary of the Treasury for Investment Security",
-        "stage": "Confirmed"
-      },
-      {
-        "name": "Paul Hollis",
-        "role": "Director of the Mint for a term of five years",
-        "stage": "Confirmed"
-      },
-      {
-        "name": "Brian Morrissey, Jr.",
-        "role": "General Counsel for the Department of the Treasury",
-        "stage": "Confirmed"
-      },
-      {
-        "name": "Francis Brooke",
-        "role": "Assistant Secretary of the Treasury",
-        "stage": "Confirmed"
-      },
-      {
-        "name": "Jonathan McKernan",
-        "role": "Under Secretary of the Treasury",
-        "stage": "Confirmed"
-      },
-      {
-        "name": "John Hurley",
-        "role": "Under Secretary for Terrorism and Financial Crimes",
-        "stage": "Confirmed"
-      },
-      {
-        "name": "Luke Pettit",
-        "role": "Assistant Secretary of the Treasury",
-        "stage": "Confirmed"
-      },
-      {
-        "name": "Jonathan Gould",
-        "role": "Comptroller of the Currency for a term of five years",
-        "stage": "Confirmed"
-      },
-      {
-        "name": "William Long",
-        "role": "Commissioner of Internal Revenue for the remainder of the term expiring November 12",
-        "stage": "Confirmed"
-      },
-      {
-        "name": "Sriprakash Kothari",
-        "role": "Assistant Secretary of the Treasury",
-        "stage": "Returned"
-      },
-      {
-        "name": "Donald Korb",
-        "role": "Chief Counsel for the Internal Revenue Service and an Assistant General Counsel in the Department of the Treasury",
-        "stage": "Withdrawn"
-      },
-      {
-        "name": "Jason De Sena Trennert",
-        "role": "Assistant Secretary of the Treasury",
-        "stage": "Withdrawn"
-      }
-    ],
+    "newNominations": [],
     "newRules": [],
     "newBills": [
       {
-        "id": "H.R. 7866",
-        "title": "American Lending Fairness Act of 2026"
+        "id": "H.R. 11149",
+        "title": "Correctional Facilities Occupational Safety and Health Act of 2026"
       },
       {
-        "id": "S. 5820",
-        "title": "Pre-Payment Fraud Prevention and Treasury Data Access Act"
-      },
-      {
-        "id": "S. 4035",
-        "title": "DEATH BETS Act"
-      },
-      {
-        "id": "S. 1986",
-        "title": "A bill to amend the Internal Revenue Code of 1986 to extend the temporary increase in limitation on the cover over of distilled spirits taxes to Puerto Rico and the Virgin Islands."
-      },
-      {
-        "id": "S. 1364",
-        "title": "Supporting American Allies Act"
-      },
-      {
-        "id": "H.R. 1378",
-        "title": "To amend the Internal Revenue Code of 1986 to extend the temporary increase in limitation on the cover over of distilled spirits taxes to Puerto Rico and the Virgin Islands."
-      },
-      {
-        "id": "S. 458",
-        "title": "Senior Citizens Tax Elimination Act"
-      },
-      {
-        "id": "H.R. 1040",
-        "title": "Senior Citizens Tax Elimination Act"
-      },
-      {
-        "id": "H.R. 701",
-        "title": "REDUCE Food Prices Act"
-      },
-      {
-        "id": "H.R. 548",
-        "title": "HSA Modernization Act"
-      },
-      {
-        "id": "H.R. 146",
-        "title": "Prohibition on IOER Act of 2025"
+        "id": "S. 5801",
+        "title": "Correctional Facilities Occupational Safety and Health Act of 2026"
       }
     ],
     "billsChanged": [],
